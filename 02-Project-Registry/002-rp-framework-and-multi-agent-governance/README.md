@@ -1,4 +1,4 @@
-# R-002 — RP Framework and Multi-Agent Governance: External Research Analysis
+# R-002 — External Research Analysis: Multi-Agent Governance
 
 **Project ID:** R-002  
 **Project directory:** `02-Project-Registry/002-rp-framework-and-multi-agent-governance/`  
@@ -9,24 +9,24 @@
 
 ## Purpose
 
-Examine selected public research statements and conceptual proposals associated with Rajashri Pattanaik and the RP Framework, particularly their treatment of authority, delegation, multi-agent coordination, runtime governance, execution evidence, enforcement, and accountability.
+Examine selected public research statements and conceptual proposals concerning authority, delegation, multi-agent coordination, runtime governance, execution evidence, enforcement, and accountability.
 
-The purpose is to extract research questions and candidate engineering concerns for later evaluation against existing BAES work. It is not to adopt the RP Framework, establish its novelty or validity, or presume that it contributes a new BAES requirement.
+The purpose is to extract research questions and candidate engineering concerns for later evaluation against existing BAES work. It is not to adopt an external framework, establish its novelty or validity, or presume that it contributes a new BAES requirement.
 
 ## Source boundary and current evidence state
 
 This initial record is based primarily on material supplied by the program owner in a conversation on 2026-12-01, including:
-- a LinkedIn article link titled *Humanodynamics: A Proposed Architecture of Human Functioning*;
-- the author's self-description and stated research interests;
+- an article proposing an architecture of human functioning;
+- a source author's self-description and stated research interests;
 - a post raising the question of governing autonomous multi-agent coalitions;
 - selected comments and replies discussing bounded authorization, authority transfer, coalition-level behavior, accountability, and execution-chain governance;
-- posts discussing Permission Architecture, governance evidence at execution, the proof boundary, enforcement integrity, observation assurance, failure semantics, and recovery integrity.
+- posts discussing permission architecture, governance evidence at execution, the proof boundary, enforcement integrity, observation assurance, failure semantics, and recovery integrity.
 
-**Important source limitation:** The supplied excerpts are not equivalent to a complete, independently archived examination of every LinkedIn article or thread. LinkedIn access, full article text, publication metadata, revision history, and context for some comments may be incomplete. Exact claims, dates, and technical details must be checked against their original source pages before being treated as verified source evidence.
+**Important source limitation:** The supplied excerpts are not equivalent to a complete, independently archived examination of every article or discussion thread. Original pages, full text, publication metadata, revision history, and context for some comments may be incomplete. Exact claims, dates, and technical details must be checked against their original sources before being treated as verified source evidence.
 
-The author's self-description characterizes RP Framework as an evolving conceptual research initiative open to technical scrutiny and empirical validation, rather than an established governance standard. This is recorded as the author's own characterization, not an independent assessment.
+The source author's self-description characterizes the discussed framework as an evolving conceptual research initiative open to technical scrutiny and empirical validation, rather than an established governance standard. This is recorded as the source author's own characterization, not an independent assessment.
 
-No claim in this record establishes that RP Framework is novel, operationally validated, superior to existing approaches, or equivalent to BAES.
+No claim in this record establishes that the discussed framework is novel, operationally validated, superior to existing approaches, or equivalent to BAES.
 
 ## Initial analytical themes
 
@@ -107,12 +107,12 @@ The analysis must distinguish stopping further actions from reconciling effects 
 
 ### 7. Domain, interaction, and context as an analytical separation
 
-The supplied Humanodynamics reference prompted a possible methodological distinction between:
+The supplied human-functioning architecture reference prompted a possible methodological distinction between:
 - elements or domains in a system;
 - interactions and relationships among those elements;
 - contextual conditions under which those interactions occur.
 
-This may be useful as an analysis aid when classifying Human–AI engineering failure modes. It is not a proposed BAES ontology, and no Humanodynamics domain taxonomy is adopted by this project.
+This may be useful as an analysis aid when classifying Human–AI engineering failure modes. It is not a proposed BAES ontology, and no external domain taxonomy is adopted by this project.
 
 ## Preliminary BAES correspondence
 
@@ -151,22 +151,22 @@ For subsequent work, classify each material statement as one of:
 - unknown / not examined.
 
 Do not:
-- treat LinkedIn engagement or agreement as technical validation;
+- treat social-network engagement or agreement as technical validation;
 - treat a conceptual architecture as an implemented control;
-- treat a prototype or author-reported test as independent validation;
+- treat a prototype or source-reported test as independent validation;
 - infer novelty from different terminology;
 - assume that coalition governance requires a new governance domain or architectural layer;
 - infer outcome accountability merely from provenance or an execution log;
 - transfer claims from an excerpt to an entire framework without examining the relevant source.
 
-Any prototype, test result, formal model, or named external framework mentioned in future material must be recorded with its exact source, version, method, test conditions, limitations, and verification status before being used as evidence.
+Any prototype, test result, formal model, or named external approach mentioned in future material must be recorded with its exact source, version, method, test conditions, limitations, and verification status before being used as evidence.
 
 ## Candidate follow-up work
 
-1. Obtain and inspect the complete Humanodynamics article and record its actual scope, definitions, assumptions, and limitations.
-2. Collect the original RP Framework articles relevant to authorization, delegation, runtime governance, execution evidence, and multi-agent systems.
+1. Obtain and inspect the complete human-functioning architecture article and record its actual scope, definitions, assumptions, and limitations.
+2. Collect the original articles relevant to authorization, delegation, runtime governance, execution evidence, and multi-agent systems.
 3. Preserve complete post/comment context where it materially affects interpretation.
-4. Identify technical references cited by the author and verify them independently.
+4. Identify technical references cited by the source and verify them independently.
 5. Compare the candidate questions against existing BAES records, including C10 and existing governance/evidence research, before proposing any new workstream.
 6. Design bounded scenarios that distinguish local authorization failure, delegation failure, composite-outcome authorization gaps, accountability gaps, enforcement bypass, incomplete observation, and recovery failure.
 7. Record counterexamples and conditions under which a proposed gap is not present.

@@ -29,10 +29,11 @@ This is the program-level index of sources and evidence locations. Detailed proj
 | Historical C1–C20 framework text coverage | [Historical comparison record](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation/blob/main/22-Historical-C1-C20-Framework-Text-Coverage-NIST-ISO.md) | Criterion-conditioned and source-limited; not a comprehensive framework comparison. |
 | Phase 1 comparative scope and criterion-dependence review | [Scope review](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation/blob/main/25-Phase-1-Comparative-Scope-and-Criterion-Dependence-Review.md) | Records limitations, ISO access boundary, and interpretation safeguards. |
 | Existing NIST/ISO source inventory | [External framework source register](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation/blob/main/10-External-Framework-Source-Register.md) | Reuse as a starting inventory only; verify current editions and source access before new work. |
+| R-002 — RP Framework and Multi-Agent Governance | [Project source and claim register](../02-Project-Registry/002-rp-framework-and-multi-agent-governance/Source-and-Claim-Register.md) | Conversation-supplied LinkedIn source excerpts and candidate claims; original-source verification and full-context review remain pending. |
 
 ## 3. Program-level source entries
 
-No new external source has been independently verified for a new track in this initial setup. Add entries only when a source has actually been inspected and its relevant details recorded.
+No additional program-level source entries are maintained here for R-002. Its detailed source inventory and claim register are maintained in the project workspace. Listing this project does not imply that all referenced articles or threads have been independently verified.
 
 ## 4. Integrity rule
 

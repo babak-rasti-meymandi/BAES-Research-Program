@@ -34,6 +34,7 @@ Initial areas of inquiry:
 ## Initial records
 
 - [001 — Initial Source Analysis](001-Initial-Source-Analysis.md)
+- [002 — Pre-ingestion Data Governance and AI Disarmament](002-Pre-ingestion-Data-Governance-and-AI-Disarmament.md)
 
 ## Planned method
 

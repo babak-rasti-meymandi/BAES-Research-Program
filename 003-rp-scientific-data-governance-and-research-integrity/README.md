@@ -36,6 +36,7 @@ Initial areas of inquiry:
 - [001 — Initial Source Analysis](001-Initial-Source-Analysis.md)
 - [002 — Pre-ingestion Data Governance and AI Disarmament](002-Pre-ingestion-Data-Governance-and-AI-Disarmament.md)
 - [003 — Contextual Integrity and Scientific Data Reuse](003-Contextual-Integrity-and-Scientific-Data-Reuse.md)
+- [004 — Systemic Silence and Evidence Distortion in Human–AI Research](004-Systemic-Silence-and-Evidence-Distortion-in-Human-AI-Research.md)
 
 ## Planned method
 

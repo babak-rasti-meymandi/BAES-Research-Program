@@ -1173,8 +1173,112 @@ A case-level and proportionate procedure for consequential control actions by on
 
 **Current conclusion:** The literature gap is narrower than previously formulated. The most defensible research object is not a new general theory of AI-agent rights, advocacy, authorization, or accountability. It is the possible operational integration of these elements in a specific class of inter-agent control decisions. Novelty remains unconfirmed.
 
-**Document status:** v0.6 — comparative test of four decision architectures and review of December 2026 cross-organizational governance literature.
+**Document status:** v0.6 — superseded by v0.7; retained as the prior comparative-test record.
 
 **Proposal revision:** Deferred pending the falsification test.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+# 26. Falsification test: existing cross-organizational intervention and affected-party procedures (v0.7)
+
+**Review date:** 22 December 2026  
+**Purpose:** Test whether existing agent-governance and rights-protection procedures already combine (i) the acting agent's delegated authority, (ii) a separate basis for affecting an external target, and (iii) procedural consideration or representation of the target's possible welfare interests.
+
+## 26.1 Hong Kong Monetary Authority (HKMA), November 2026
+
+The HKMA's *Discussion Paper on Agentic A.I. Governance in the Banking Sector* is a close comparator for cross-organizational agent interactions. It distinguishes outbound, inbound, and peer/ecosystem interactions. For peer interactions between agents operated by different institutions, service providers, or market participants, it identifies identity, authority, data exchange, shared protocols, responsibility allocation, dispute handling, dependencies, and operational resilience as governance concerns.
+
+The paper proposes risk-based "Know Your Agent" arrangements to establish the agent's identity, operator, principal, mandate, scope, limits, delegation capability, revocation arrangements, and records for audit, investigation, dispute resolution, and customer redress. It explicitly distinguishes authentication from verification of authority to issue a particular instruction. It also proposes shared-responsibility arrangements allocating identity, mandate establishment, security, monitoring, incident notification, dispute management, suspension, and customer redress.
+
+This is a substantial overlap with the proposed workflow's organizational and procedural dimensions. It rules out claims that cross-organizational agent identity, mandate verification, responsibility allocation, dispute management, suspension, and redress are absent from contemporary agent-governance literature.
+
+**Scope limitation:** The HKMA paper is a banking-sector discussion paper seeking views, not a final universal rule or validated operational standard. Its most developed examples concern an institution accepting instructions from a customer/counterparty agent, using an external agent as a tool, and protecting customers and institutional systems. The reviewed text does not establish a general procedure for an acting agent to impose a consequential control action (such as suspension, modification, or termination) on a separately operated target agent while treating that target's possible welfare interests as an independent consideration. Nor does it establish an AI-welfare representative role for that target. This is a bounded observation about the reviewed paper, not proof of absence in all related materials.
+
+Source:
+- Hong Kong Monetary Authority (November 2026), *Discussion Paper on Agentic A.I. Governance in the Banking Sector*, especially sections 1, 4.5, 7.2, 9.1–9.5. https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261102e3a1.pdf
+
+## 26.2 Purpose- and conduct-bound authorization
+
+Boston Consulting Group's 2026 discussion of the authorization gap argues that authorization must constrain not only the purpose an agent pursues but also its conduct, including terms of service, third-party rights, and effects on others. It also emphasizes actor identity, principal attribution, traceable delegation, runtime controls, and accountability.
+
+This narrows the candidate gap further: it would be inaccurate to claim that current agent-governance work ignores third-party rights or the effects of an agent's conduct on others.
+
+**Scope limitation:** The reviewed BCG article frames third-party rights and effects as constraints within enterprise authorization. It does not, in the inspected discussion, develop a procedure for independently representing the possible welfare interests of another AI system as a target of an intervention, or distinguish the target's operator from an independent representative of the target.
+
+Source:
+- Boston Consulting Group (2026), *The Authorization Gap in AI Agent Governance*. https://www.bcg.com/publications/2026/authorization-gap-ai-agent-governance
+
+## 26.3 Human affected-party safeguards: useful comparator, not direct equivalence
+
+The UK Information Commissioner's Office guidance on AI and data protection describes safeguards for affected individuals, including human intervention, expression of a point of view, contesting a decision, and an explanation. It stresses that human intervention must be meaningful: the reviewer must have authority and capability to change the decision and must consider relevant information supplied by the individual.
+
+This demonstrates that contestability, affected-party input, and effective review are established procedural ideas. They cannot be claimed as novel in themselves.
+
+**Scope limitation:** These safeguards concern legally protected human data subjects and specific data-protection contexts. They do not establish that AI systems currently possess equivalent legal rights, nor do they answer whether or how an AI system's possible welfare interests should be represented. The analogy is procedural only; it must not be used to smuggle in an assumption of AI personhood or legal standing.
+
+Source:
+- UK Information Commissioner's Office, *How do we ensure individual rights in our AI systems?* https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-individual-rights-in-our-ai-systems/
+
+## 26.4 Three-basis test: results
+
+| Required basis | Existing coverage found | Remaining question |
+|---|---|---|
+| A. Authority to direct the acting agent | Extensive: delegated mandates, principal identity, scope, limits, revocation, intent-bound authorization | No broad novelty claim is supportable |
+| B. Legitimate basis to affect an external target | Partial-to-substantial: third-party rights/conduct constraints, external-agent boundaries, customer/counterparty mandates, dispute and suspension arrangements | Does an instruction from X establish any authority over Y's agent B, or is a separate legal, contractual, institutional, or emergency basis required in this specific intervention class? |
+| C. Consideration/representation of the target's possible welfare interests | AI-welfare literature addresses advocacy and moral uncertainty; general rights frameworks provide contest and review analogies | Is there a case-level procedure that integrates target-specific welfare representation with A and B, while avoiding assumptions about consciousness, personhood, or legal status? |
+
+The three bases must not be collapsed:
+- X's authority to instruct A is not, by itself, authority to control B.
+- A legal or operational basis to intervene in B does not, by itself, settle how possible welfare interests should be considered.
+- Advocacy for B's possible interests does not itself create jurisdiction, veto power, or final decision authority.
+
+## 26.5 Revised scenario and boundary conditions
+
+The scenario should be sharpened to prevent the research question from collapsing into ordinary external-agent authentication:
+
+- Organization X operates Agent A and delegates to A a protective task.
+- Organization Y separately operates Agent B.
+- A receives a valid instruction from X to suspend or restrict B because B is credibly suspected of causing material harm to X's systems.
+- A has the technical capability to perform the intervention. The validity of X's instruction to A is not disputed.
+- Whether X, A, or another institution has a legitimate basis to affect B is disputed or uncertain; Y contests the intervention.
+- Evidence of B's harmful conduct is incomplete, while the intervention could cause material and partly irreversible loss of B's state or continuity.
+- B's possible welfare interests are uncertain. No assumption is made that B is conscious, a person, or a legal rights-holder.
+- The decision must distinguish urgent containment from subsequent investigation, adjudication, and restoration.
+
+This isolates the research issue: not whether A can authenticate X's instruction, but how the decision process should handle the separation between X's internal delegation, the external basis for intervention against B, and the uncertain interests of B.
+
+## 26.6 Falsification outcome
+
+**Rejected as novelty claims:**
+- delegated authority, principal attribution, mandate validation, and revocation;
+- cross-organizational agent interaction and shared responsibility;
+- third-party rights and effects on others as authorization constraints;
+- independent review, contestability, dispute management, suspension, audit, and redress as general governance mechanisms;
+- generic advocacy and devil's advocacy for uncertain AI welfare.
+
+**Not yet falsified, but not established as novel:**
+A specific case-level decision procedure for an AI agent's consequential intervention against a separately operated AI target, which keeps separate (1) the acting principal's authority, (2) the external legal/institutional basis for affecting the target, and (3) independent procedural consideration of the target's possible welfare interests. The procedure would need to explain how urgency, severity, reversibility, identity uncertainty, evidence quality, target-side participation, conflicts of interest, and post-action review alter the permissible process.
+
+The remaining distinction may be an integration and operationalization problem rather than a wholly new normative principle. That is a legitimate research possibility, but its value must be demonstrated by showing that the separation changes a decision, reveals a failure mode, or improves accountability compared with the nearest existing procedures.
+
+## 26.7 Next test
+
+The next step is not to add more roles or safeguards by default. It is to conduct a structured **decision-difference test** on the refined scenario:
+
+1. Apply the HKMA-style mandate / shared-responsibility approach.
+2. Apply the AI-welfare advocacy / devil's-advocate approach.
+3. Apply the combined three-basis procedure proposed here.
+4. Identify whether any approach authorizes, rejects, delays, narrows, or conditions the intervention differently.
+5. Record the exact premise or procedural step responsible for each difference.
+6. Test counter-scenarios: imminent severe harm; weak evidence; reversible pause; irreversible deletion; target able to respond; target unable to respond; conflicting claims by X and Y.
+
+If the combined procedure produces no material decision difference or merely restates existing safeguards, the proposed research contribution should be reduced or abandoned. If it produces a defensible difference, the contribution can be stated narrowly and evaluated further.
+
+**Current conclusion:** The candidate gap survives only as a narrow, unconfirmed integration question. It is not evidence that existing governance lacks cross-organizational authorization, intervention controls, third-party safeguards, or AI-welfare advocacy.
+
+**Document status:** v0.7 — falsification test against the HKMA November 2026 discussion paper, purpose- and conduct-bound authorization, and affected-person contestability guidance.
+
+**Proposal revision:** Deferred pending the decision-difference test.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

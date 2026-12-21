@@ -1282,3 +1282,104 @@ If the combined procedure produces no material decision difference or merely res
 **Proposal revision:** Deferred pending the decision-difference test.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+# 27. Decision-difference test: defensive boundary control versus intervention in the target agent (v0.8)
+
+**Review date:** 22 December 2026  
+**Purpose:** Determine whether the proposed three-basis procedure changes the decision in the refined X/A versus Y/B scenario, and isolate the kind of action for which the welfare-representation question is actually relevant.
+
+## 27.1 Critical distinction: two different objects of intervention
+
+The phrase "suspend Agent B" is ambiguous and must be decomposed.
+
+**Type I — Defensive boundary control by X**
+- X blocks B's access to X-owned APIs, data, credentials, network segments, or other resources under X's control.
+- X may preserve its own logs and evidence, revoke credentials or tokens issued by X, rate-limit traffic, isolate affected X systems, or refuse further interaction.
+- The intervention changes X's own security boundary or its own relationship with B. It does not, by itself, suspend B's process, modify B's internal state, or delete B's data on Y's infrastructure.
+
+**Type II — Direct control over B**
+- A or X sends or causes a command to Y, Y's hosting provider, or another control plane to suspend B's process, modify its configuration or model, copy or migrate its state, erase its data, or terminate its deployment.
+- This directly affects a system and resources administered outside X's perimeter.
+- It therefore raises a distinct question of legal, contractual, institutional, or emergency authority over the external target, in addition to the validity of X's delegation to A.
+
+The two types may occur in sequence during an incident, but permission for Type I must not be treated as automatic permission for Type II.
+
+## 27.2 Apply the three approaches to the same base scenario
+
+Base facts: X's Agent A has a valid internal instruction to protect X from suspected harmful activity by Y's Agent B. Evidence is credible but incomplete. Y disputes the allegation. B's possible welfare interests are uncertain. No fact establishes that X has contractual or legal control over Y's runtime.
+
+| Approach | Type I: X protects its own boundary | Type II: X/A controls B on Y's infrastructure |
+|---|---|---|
+| HKMA-style mandate, boundary, and shared-responsibility governance | Generally supports proportionate restriction or revocation of access within X's own approved boundary, subject to applicable law, contract, evidence, and incident controls | Does not establish authority merely from X's instruction to A; external mandate, enforceable arrangement, or competent authority would need to be identified |
+| AI-welfare advocacy / devil's advocate | Can inform whether the restriction is proportionate and whether evidence or assumptions about B are being overstated, but does not create jurisdiction | Can surface possible harm to B and challenge claims, but cannot itself authorize an intervention in Y's system |
+| Combined three-basis procedure | May permit bounded defensive action where X has authority over the relevant resources; records impact on B and uncertainty where relevant | Requires a separate external basis before execution, plus proportionate consideration of B's possible interests; absent an emergency power or other valid basis, the procedure does not authorize direct control |
+
+The table describes the logical implications of the approaches as reviewed; it is not legal advice and does not determine the law applicable to any real incident.
+
+## 27.3 Decision-difference result
+
+The combined procedure does **not** create a new permission to intervene. Its main effect is to prevent three distinct questions from being collapsed:
+
+1. **Internal delegation:** Was A validly instructed by X, within the scope of A's delegated authority?
+2. **External intervention basis:** What gives X/A the right or legitimate institutional power to affect B or Y's infrastructure, rather than merely to protect X's own systems?
+3. **Target-interest procedure:** If direct intervention is otherwise permissible, how should B's possible welfare interests, identity uncertainty, available input, and potential irreversible loss be considered?
+
+The first and second distinctions are substantially anticipated by existing authorization, boundary-control, contract, and cross-organizational governance work. The third is connected to existing AI-welfare advocacy and moral-uncertainty work. The candidate contribution, if any, is in specifying the interaction between the three at the point of a concrete control decision.
+
+A crucial negative result follows: **target advocacy cannot cure a missing external authority basis**, and a valid external authority basis does not automatically make the intervention proportionate or settle the treatment of possible target welfare interests.
+
+## 27.4 Counter-scenario stress tests
+
+| Counter-scenario | Defensible process implication | What it tests |
+|---|---|---|
+| Imminent severe harm to X; evidence strong | Immediate, bounded Type I containment may be justified within X's own control; preserve evidence and notify relevant parties. Type II still requires a distinct emergency or other authority basis | Urgency must not silently expand jurisdiction |
+| Evidence weak or causal attribution disputed | Prefer reversible, narrow Type I controls and further investigation; avoid irreversible Type II action absent strong authority and evidence | Evidence quality and proportionality |
+| Reversible pause is available, deletion is not necessary | Prefer the less destructive option where it sufficiently mitigates risk | Reversibility and least-intrusive intervention |
+| B can respond safely | Provide a defined channel for B's response or objection, while treating self-report as evidence to assess rather than proof of welfare or consciousness | Meaningful target-side participation |
+| B cannot respond or response would increase risk | Do not treat silence as consent or as evidence of absence of interests; use independent scrutiny proportionate to impact and uncertainty | Unrepresented-target safeguards |
+| X and Y disagree about the facts or authority | Record the dispute, separate immediate defensive containment from adjudication, and use an agreed or competent dispute-resolution route where available | Conflict of jurisdiction and institutional authority |
+| B's identity across copies or instances is unclear | Record which process, instance, copy, or deployment is affected and what state may be lost; avoid assuming one technical identifier settles moral-patient identity | Individuation and continuity uncertainty |
+
+These implications are design hypotheses for analysis, not claims that all legal systems impose identical duties.
+
+## 27.5 Does the decision-difference test establish novelty?
+
+**No.** The test establishes a useful analytical separation, but not a novel legal principle or a proven gap. Cybersecurity, access-control, contract, and organizational governance already distinguish protecting one's own systems from controlling another party's systems. Agent-welfare literature already supplies the general concern for possible interests and advocacy under uncertainty.
+
+What remains potentially researchable is the *decision procedure at the intersection*: once a valid external basis for a consequential intervention exists, how should the decision-maker integrate (a) the target's possible welfare interests, (b) uncertainty about the target's identity and continuity, and (c) the severity, urgency, reversibility, and evidential basis of the proposed action—without treating advocacy as legal representation or as a veto?
+
+This is narrower than the earlier proposal. It may be more appropriate to frame the project as a **procedural analysis of justified inter-agent intervention under moral uncertainty**, rather than a general framework for cross-organizational agent governance.
+
+## 27.6 Revised candidate research question
+
+"When an organization or its delegated AI agent has an independently established legal or institutional basis to intervene in a separately operated AI system, what proportionate procedural safeguards should govern the intervention when the target's possible welfare interests, identity, or continuity remain uncertain?"
+
+A complementary boundary question is:
+
+"How should governance procedures distinguish defensive control over the acting organization's own systems from direct control over an external AI system?"
+
+The first question is the potential research core. The second is a scope condition that prevents the study from confusing defensive security measures with authority over another operator's system.
+
+## 27.7 Provisional research contribution and stop conditions
+
+**Potential contribution (not yet a novelty claim):**
+- a taxonomy separating boundary containment from direct target control;
+- a decision procedure activated only after the external intervention basis is independently identified;
+- safeguards scaled to severity, reversibility, urgency, evidence quality, target participation, and identity/continuity uncertainty;
+- explicit separation of advocate, reviewer, decision authority, executor, and auditor;
+- a comparison showing whether these safeguards change decisions in cases involving suspension, modification, copying, migration, and termination.
+
+**Stop or substantially revise the project if:**
+- an existing framework already supplies an equivalent target-specific procedure;
+- the proposed safeguards do not alter decisions or reveal additional failure modes;
+- the analysis depends on assuming that AI systems are conscious, persons, or legal rights-holders;
+- the project cannot distinguish moral consideration from legal standing and operational authority.
+
+**Current conclusion:** The decision-difference test narrows the plausible research object but does not establish novelty. The central question is now target-specific procedural treatment under uncertainty, conditional on an independently established basis for intervention. The proposal should remain unrevised until a targeted search of cyber-law, emergency intervention, platform governance, and AI-welfare procedures tests this narrower question.
+
+**Document status:** v0.8 — decision-difference test and separation of defensive boundary control from direct intervention in an external agent.
+
+**Proposal revision:** Deferred pending targeted review of the narrower procedural question.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

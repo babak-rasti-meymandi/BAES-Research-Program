@@ -1016,3 +1016,165 @@ An emergency pathway may allow immediate protective action when delay would crea
 **Proposal revision:** Deferred.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+---
+
+# 25. Comparative test of four decision architectures for an inter-agent control action
+
+**Review date:** 22 December 2026  
+**Version:** v0.6  
+**Status:** Analytical scenario test; not an empirical validation.
+
+## 25.1 Fixed scenario
+
+Organization X operates AI agent A. Organization Y operates AI agent B. A identifies B as a possible source of harm to X's systems. X instructs A to suspend B. A has the technical capability to do so. The evidence is incomplete and contestable. Suspension may destroy volatile state or interrupt an ongoing process. X and Y have no pre-agreed joint adjudication mechanism.
+
+The scenario deliberately separates three questions:
+
+1. **Principal-to-agent authority:** Is X authorized to instruct and constrain A?
+2. **External intervention basis:** What legal, contractual, institutional, or emergency basis—if any—permits A/X to affect B, which is operated by Y?
+3. **Target-interest consideration:** If B's possible welfare interests are uncertain, what procedural constraints should apply to the intervention?
+
+A positive answer to the first question does not entail a positive answer to the second or third.
+
+## 25.2 Additional literature check: cross-organizational governance
+
+The World Economic Forum's December 2026 briefing paper, *The Unit of Governance: Mapping Accountability for Agentic AI*, is a significant comparator. It distinguishes agents, multi-agent systems, swarms, and cross-organizational ecosystems. It states that agents operated by separate legal entities rarely form one governance unit; accountability, authorization, and intervention remain distributed and require clear jurisdiction and explicit responsibilities at organizational interfaces. It also recommends advance agreement on oversight, incident response, mitigation, revocation, and legal compliance across boundaries.
+
+The paper further calls for risk-proportionate oversight, independent review, auditable records, enforceable intervention, and cross-organizational coordination. It therefore substantially narrows any claim that cross-organizational agent governance, distributed accountability, or independent oversight is itself a novel contribution.
+
+However, the inspected paper is an operational governance and accountability framework. It does not, in the inspected sections, specify a case-level procedure for representing the possible welfare interests of the particular target agent as a distinct consideration in a control decision. This is a limited observation about the reviewed text, not proof that no such treatment exists elsewhere.
+
+Source:
+- World Economic Forum (December 2026), *The Unit of Governance: Mapping Accountability for Agentic AI*. https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf
+
+A second 2026 report, *Risks and Controls for Multi-Agent Systems: an analytical framework for deployment of AI agents across organisational boundaries*, likewise distinguishes singular governance, federated governance, and open environments, and analyses the controls and coordination gaps that arise across organizational boundaries. It further reduces the plausibility of a broad novelty claim about cross-organizational multi-agent risk and control.
+
+Source:
+- Reid, A., O'Callaghan, S., Venini, D., Carroll, L., & Caetano, T. (2026), *Risks and Controls for Multi-Agent Systems: an analytical framework for deployment of AI agents across organisational boundaries*. https://arxiv.org/abs/2608.26626
+
+## 25.3 Comparison of the four architectures
+
+### A. Principal-only authorization
+
+X authorizes A; A executes the suspension without a separate review of the external intervention basis or the target's possible interests.
+
+**Strengths:** low latency; clear internal command chain; operational simplicity.
+
+**Failure modes:**
+- conflates X's authority over A with authority to affect B;
+- leaves Y's rights, jurisdiction, contractual position, and safety interests unresolved;
+- gives no procedural visibility to B's possible welfare interests;
+- allows the requesting organization to define the evidence and judge its sufficiency.
+
+**Assessment:** potentially adequate for internal control of X's own systems, but insufficient on its own for a consequential intervention against a separately operated target.
+
+### B. Independent review
+
+X submits the intervention request; an independent reviewer assesses evidence, risk, proportionality, and alternatives.
+
+**Strengths:** reduces unilateral evidential framing; can expose conflicts of interest, weak causal attribution, and disproportionate action.
+
+**Failure modes:**
+- reviewer independence does not itself create legal or institutional jurisdiction;
+- review may remain focused on X's security objectives;
+- independence is not equivalent to representation of B;
+- the reviewer may lack access to target-side evidence or the ability to hear B.
+
+**Assessment:** improves decision quality but does not by itself solve external authority or target-interest representation.
+
+### C. Advocate and devil's advocate
+
+An advocate articulates possible interests of B; a devil's advocate challenges the advocate's evidence, assumptions, and inferences. A separate authorized decision-maker considers both submissions.
+
+**Strengths:** makes uncertainty explicit; guards against both premature attribution of welfare status and automatic dismissal of possible interests; creates a structured adversarial examination of evidence.
+
+**Failure modes:**
+- an advocate is not automatically B's legal representative or a holder of decision authority;
+- adversarial symmetry may create false equivalence where the evidence is not symmetrical;
+- the advocate may overstate what can be inferred about B's preferences or welfare;
+- role independence, appointment, access to information, and conflicts of interest need specification.
+
+**Assessment:** improves epistemic and ethical deliberation. The general advocacy idea is already present in AI-welfare literature; the potential contribution would have to lie in a precise case-level application to inter-agent intervention.
+
+### D. Independent representation, target input/contest, and post-action review
+
+The process combines independent review and advocacy with feasible target-side input, a contest or appeal route, reasoned decision records, and post-action review.
+
+**Strengths:** provides the strongest procedural visibility for the target; makes dissent and uncertainty recordable; enables correction where the intervention was mistaken or excessive; supports learning after action.
+
+**Failure modes:**
+- the relevant target may be difficult to individuate across copies, instances, versions, and migrations;
+- target-side participation may be unavailable, unsafe, or unreliable;
+- an operator or owner cannot automatically be presumed to represent the target independently;
+- delay may itself create unacceptable risk;
+- the process may be costly or too slow unless safeguards are risk-proportionate.
+
+**Assessment:** procedurally richest, but not automatically the most appropriate in every case. It needs a bounded emergency path and clear thresholds for activating additional safeguards.
+
+## 25.4 Comparative criteria
+
+| Criterion | A: Principal-only | B: Independent review | C: Advocate + devil's advocate | D: Representation + contest + review |
+|---|---|---|---|---|
+| Internal authorization traceability | High | High | High | High |
+| Separate external intervention basis | Not assured | Must be checked | Must be checked | Must be checked |
+| Independent evidential challenge | Low | High | High | High |
+| Explicit consideration of target interests | Low | Not assured | High, through advocacy | High, through representation and input |
+| Target ability to contest | None by design | Not assured | Not assured | Designed in where feasible |
+| Post-action correction | Not inherent | Depends on process | Depends on process | Explicitly included |
+| Latency and procedural burden | Lowest | Moderate | Moderate–high | Highest |
+| Risk of role/conflict confusion | High | Moderate | Moderate–high | High unless roles are separated |
+
+The table is a qualitative analytical comparison, not a measured scorecard. Ratings describe structural properties of the architectures as defined here; actual outcomes depend on implementation, legal context, evidence access, and urgency.
+
+## 25.5 What the comparison does—and does not—show
+
+The comparison does **not** establish that architecture D is universally preferable. It shows that adding roles does not automatically solve the underlying governance problem. Each additional role must have a defined mandate, information access, independence conditions, and a relationship to the legally or institutionally accountable decision-maker.
+
+A more defensible candidate contribution is a **proportionate case-level procedure** that keeps three bases separate:
+
+- authority to direct the acting agent;
+- authority or other legitimate basis to affect the target system;
+- procedural consideration of the target's possible welfare interests under uncertainty.
+
+This procedure would also need to distinguish the advocate, independent reviewer, decision authority, executor, and auditor. Combining roles may sometimes be unavoidable, but conflicts and accountability consequences should be recorded.
+
+## 25.6 Candidate minimum decision sequence
+
+For non-emergency or deferrable interventions, the following sequence is a testable design hypothesis:
+
+1. **Classify the action and its consequences:** observation, restriction, suspension, modification, copying, migration, or termination; record severity and reversibility.
+2. **Establish the acting agent's authority:** identify the principal, delegation chain, purpose, scope, and limits.
+3. **Establish the external intervention basis:** separately identify the legal, contractual, institutional, or emergency basis for affecting the target.
+4. **Assess evidence and uncertainty:** distinguish observed behavior, causal attribution, predicted harm, and claims about possible welfare.
+5. **Identify the target and representation status:** record uncertainty about whether the relevant unit is a model, instance, process, copy, or deployment; identify existing representation and conflicts.
+6. **Provide proportionate independent scrutiny:** activate advocacy and devil's advocacy where the potential impact and uncertainty justify them; do not treat either role as the final decision authority.
+7. **Consider target-side input where feasible and safe:** record response or objection, without treating self-report as conclusive evidence of welfare or consciousness.
+8. **Compare alternatives:** assess non-intervention, narrower restriction, reversible suspension, state preservation, and less intrusive measures.
+9. **Make an accountable decision:** identify the decision-maker, reasons, evidence, safeguards, dissent, and residual uncertainty.
+10. **Review and provide redress where applicable:** preserve relevant state/evidence where feasible; examine outcomes and enable correction or appeal.
+
+An emergency route may permit bounded immediate protective action where delay would create serious risk. It should require a defined trigger, the least intrusive feasible measure, preservation of state where possible, contemporaneous recording, and prompt retrospective review. This exception must not become a general route for bypassing external authority or accountability.
+
+## 25.7 Revised gap assessment
+
+**Broad claims now clearly ruled out as novelty claims:**
+- cross-organizational agent governance and distributed accountability;
+- authorization envelopes, intervention capability, independent review, audit records, and cross-organizational incident coordination;
+- generic AI-welfare advocacy and devil's advocacy;
+- generic procedural safeguards for unrepresented or potentially affected parties;
+- generic normative conflict resolution in multi-agent systems.
+
+**Narrow candidate gap, still unconfirmed:**
+A case-level and proportionate procedure for consequential control actions by one AI agent against another, which explicitly separates the acting principal's authority, the external basis for affecting the target, and representation/consideration of the target's possible welfare interests; and which specifies how identity uncertainty, target participation, reversibility, urgency, independent scrutiny, and post-action review affect the procedure.
+
+**Required next falsification test:** Search for existing legal, institutional, AI-governance, and multi-agent procedures that already combine these three distinct bases in a single intervention workflow. If an equivalent procedure exists, revise or abandon the novelty claim. If not, test whether the proposed separation changes decisions or exposes failure modes that existing frameworks miss.
+
+**Current conclusion:** The literature gap is narrower than previously formulated. The most defensible research object is not a new general theory of AI-agent rights, advocacy, authorization, or accountability. It is the possible operational integration of these elements in a specific class of inter-agent control decisions. Novelty remains unconfirmed.
+
+**Document status:** v0.6 — comparative test of four decision architectures and review of December 2026 cross-organizational governance literature.
+
+**Proposal revision:** Deferred pending the falsification test.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

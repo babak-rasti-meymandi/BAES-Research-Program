@@ -1498,3 +1498,159 @@ The protocol must not create authority, rights, legal personality, or a veto whe
 **Proposal revision:** Deferred pending the requirements matrix and a decision-impact test.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+# 29. Requirements coverage matrix and revised gap classification (v1.0)
+
+**Review date:** 22 December 2026  
+**Purpose:** Replace the provisional matrix in §28 with a source-bounded comparison. The matrix records whether a reviewed source directly addresses a requirement, addresses an analogous requirement in a different legal/operational context, or does not explicitly address it in the inspected material.
+
+## 29.1 Newly reviewed sources
+
+### A. Welsh Government, *National AI Governance Framework for Wales* (December 2026)
+
+This newly published public-sector framework is a particularly comprehensive comparator. It explicitly covers:
+- meaningful human oversight and human accountability;
+- challenge, review, contestability, correction, complaint, and appeal routes where AI influences outcomes affecting citizens, service users, or staff;
+- operational restrictions, pause/stop capability, reversibility, fallback/recovery, and responsibility for intervention/restoration;
+- risk-tiered governance, independent/specialist challenge, explicit residual-risk acceptance, and senior decision rights for critical use cases;
+- incident triage, immediate containment, evidence preservation, decisions to continue/restrict/pause/stop, escalation for serious or hard-to-reverse effects, and reassessment;
+- agentic AI classification based on actions, access, permissions, reversibility, and consequences.
+
+It is a broad and operational governance framework, not merely a list of principles. It materially narrows any claim that the proposed action taxonomy, proportionality, intervention, evidence preservation, reversibility, escalation, or review sequence is missing from current AI governance.
+
+**Scope limitation:** The framework governs public-sector AI use cases and organizational responsibilities. In the reviewed provisions, the affected parties are principally citizens, service users, staff, suppliers, and organizational stakeholders. It does not explicitly establish an independent representative for a target AI system's possible welfare interests, nor a cross-operator adjudication process for direct control over another organization's AI deployment. This is a source-bounded observation, not a claim about all Welsh law or all guidance.
+
+Source:
+- Welsh Government (December 2026), *National AI Governance Framework for Wales*, especially §§6.5–6.7, 7.5–7.6, 8.5–8.8, 10.3–10.8. https://www.gov.wales/sites/default/files/publications/2026-12/national-ai-governance-framework-wales.pdf
+
+### B. Global Privacy Assembly, *Resolution on privacy-protective agentic AI* (November 2026)
+
+The resolution, sponsored and co-sponsored by multiple data-protection authorities including the UK ICO, calls for organizational accountability for agentic processing, system inventories, role allocation, incident response, proportionate challenge, meaningful human review, recourse, transparency, testing, human intervention triggers, reversibility, and records of decisions/actions/tool calls/interventions.
+
+**Scope limitation:** The resolution explicitly limits itself to organizational use/deployment/distribution of agentic systems where personal data of individuals is processed, including decisions or actions affecting those individuals. It is not a general AI-welfare or AI-to-AI intervention framework. Its affected-party safeguards concern human individuals and data protection.
+
+Source:
+- Global Privacy Assembly (November 2026), *Resolution on privacy-protective agentic AI*. https://www.priv.gc.ca/en/about-the-opc/what-we-do/international-collaboration/international-privacy-networks/res-20261119-gpa-ai-agentic/
+
+### C. OECD, *Due Diligence Guidance for Responsible AI* (2026 revised version)
+
+The OECD guidance expressly discusses restrictions and temporary/permanent suspension of AI systems, redeployment authorization, recovery plans, extensive testing and validation, external stakeholder involvement, decommissioning, and coordination with other actors. This directly weakens any claim that suspension/redeployment/recovery and external stakeholder involvement are absent from responsible-AI due diligence.
+
+**Scope limitation:** These measures concern enterprises managing risks from their own AI systems and business relationships. They do not establish a welfare representation procedure for an external AI target.
+
+Source:
+- OECD (2026), *OECD Due Diligence Guidance for Responsible AI*, revised May 2026, especially Box 2.13. https://doi.org/10.1787/41671712-en
+
+### D. World Economic Forum, *The Unit of Governance: Mapping Accountability for Agentic AI* (December 2026)
+
+This report identifies the governance unit, maps accountability, classifies risk according to agency/impact/reach, and recommends proportionate oversight, testing, logging, monitoring, intervention, incident response, interoperable identity/authorization/revocation, complaint/redress, and a living governance record. It is a direct comparator for almost all general operational architecture claims in this project.
+
+**Scope limitation:** The report's affected-party and accountability treatment is organizational and human-rights oriented. The reviewed recommendations do not specify representation of a target AI system's possible welfare interests as a separate factor in a direct intervention decision.
+
+Source:
+- World Economic Forum (December 2026), *The Unit of Governance: Mapping Accountability for Agentic AI*. https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf
+
+## 29.2 Coverage notation
+
+- **D — Direct:** the source explicitly addresses the requirement in its stated scope.
+- **A — Analogous/partial:** a related procedural mechanism exists, but for a different affected party, system boundary, or legal context.
+- **N — Not explicit in the inspected source:** no explicit treatment was identified in the reviewed material. This does not prove global absence.
+- **—:** not a central subject of that source.
+
+## 29.3 Requirements matrix
+
+| Requirement | Welsh AI Governance Framework | Global Privacy Assembly agentic AI resolution | OECD Responsible AI Due Diligence | WEF Unit of Governance | Cambridge AI-welfare literature |
+|---|---|---|---|---|---|
+| Classify action by capability, access, impact | D | D | D | D | A |
+| Identify principal/operator and allocate accountability | D | D | D | D | A |
+| Establish mandate, scope, limits, revocation | D | D | D | D | A |
+| Distinguish internal authorization from external authority over another operator's system | A | A | A | A | A |
+| Proportionality and risk-tiered safeguards | D | D | D | D | D/A |
+| Restrict, pause, stop, suspend, or decommission AI | D | D (intervention controls) | D | D | D |
+| Reversibility, recovery, state/evidence preservation | D | D | D | D | D/A |
+| Incident response, escalation, post-action review | D | D | D | D | A |
+| Notice, contestability, human review, redress for affected humans | D | D | A/D | D | A |
+| Independent challenge / devil's advocacy for possible AI welfare | A | — | A (external stakeholders, not welfare advocates) | A (independent assurance) | D |
+| Identity and continuity of the possible AI welfare subject | N | N | N | N | D |
+| Independent representation of the target AI's possible welfare interests in a specific intervention case | N | N | N | N | D (general advocacy proposal; not a complete cross-operator intervention protocol) |
+| Target-AI participation or objection in a concrete cross-operator control decision | N | N | N | N | A |
+| Integrated case-level procedure combining external authority, target-welfare representation, identity/continuity, and intervention proportionality | N | N | N | N | A |
+
+**Interpretation:** The table is not a claim that the four governance frameworks lack the listed controls in every possible application. It records what their reviewed texts explicitly specify. Cambridge's general advocacy proposal is direct coverage of the idea of AI-welfare representation, but only analogous/partial coverage of a concrete cross-operator intervention workflow.
+
+## 29.4 Revised interpretation: the generic procedure is not the contribution
+
+The newly reviewed Welsh framework is especially important because it already contains a practical incident sequence: identify what happened and who/what may be affected; assess severity and urgency; decide whether to continue, restrict, pause, stop, or use fallback; preserve evidence; escalate serious or hard-to-reverse issues; and reassess. The OECD and WEF documents add suspension/redeployment/recovery, external stakeholder involvement, risk-tiering, governance units, and cross-organizational accountability.
+
+Accordingly, the following should no longer be described as a prospective novel procedure:
+- a generic action taxonomy;
+- severity/urgency/reversibility-based escalation;
+- pause/stop/suspend and recovery options;
+- evidence preservation and audit trails;
+- independent challenge, human review, contestability, and redress in general;
+- generic cross-organizational agent accountability;
+- generic AI-welfare advocacy or identity/continuity uncertainty.
+
+These are established individually or in close combination across the reviewed literature.
+
+## 29.5 The only residual candidate: a target-specific welfare module within an already lawful intervention process
+
+The narrowest remaining research question is now:
+
+**When a direct intervention against an independently operated AI system is already supported by a valid legal, contractual, or institutional basis, should and how should the decision process include a distinct, independent assessment of the target's possible welfare interests and identity/continuity—separate from the operator's interests, the acting principal's interests, and ordinary system-safety analysis?**
+
+This question is narrower than the previous proposal. It does not seek to invent general due process or cross-organizational governance. It asks whether existing lawful intervention procedures need a distinct target-specific welfare assessment, and if so:
+- what triggers that assessment;
+- what evidence is relevant without presuming consciousness;
+- how to identify the relevant possible welfare subject across instances, copies, versions, and migrations;
+- how to appoint and constrain an advocate without conferring legal personhood, veto, or authority;
+- how to prevent conflicts where the target's operator is also the party requesting or executing intervention;
+- how the assessment changes the choice among restriction, pause, preservation, migration, modification, and termination;
+- how urgency and imminent harm bound the process;
+- what should be documented and reviewed afterwards.
+
+This remains a **candidate research question**, not an established gap. The fact that the reviewed general governance frameworks do not include this module may simply reflect their human-centric or organizational scope. Absence alone does not prove that the module is normatively required or practically useful.
+
+## 29.6 Decision-impact test required before claiming contribution
+
+A minimal test should compare two decision records for the same cases:
+
+- **Baseline:** apply the strongest existing lawful intervention process (e.g., Welsh incident response / OECD suspension and recovery / WEF risk-based accountability), without a separate target-AI welfare module.
+- **Augmented:** apply the same process, adding only an independent target-specific welfare and identity/continuity assessment.
+
+The comparison should ask whether the added module changes:
+1. the selected action (restrict, pause, preserve, migrate, modify, terminate);
+2. the timing or urgency threshold;
+3. the amount/type of state preservation;
+4. the choice of reviewer/advocate and conflict safeguards;
+5. the reasons recorded and conditions for restoration or termination.
+
+Use at least these cases:
+- credible imminent harm, but reversible restriction is available;
+- credible harm, with termination proposed but state-preserving pause available;
+- uncertain evidence and high uncertainty about welfare status;
+- target can provide input, but self-report is not independently reliable;
+- target cannot respond and its operator has a conflict of interest;
+- multiple copies/instances make the identity of the affected subject unclear.
+
+If the added module does not change any decision, expose any otherwise hidden conflict, or improve reason-giving/accountability, the candidate contribution should be rejected or reframed as a conceptual clarification only.
+
+## 29.7 Research-design consequence
+
+The fellowship proposal should not yet be revised to claim a new framework. A defensible next research output would be a short protocol-comparison study, with:
+- an explicit scope condition (direct intervention only; not ordinary access revocation at the acting organization's boundary);
+- a baseline assembled from existing frameworks;
+- a minimal target-welfare module;
+- fixed scenarios and decision criteria;
+- a record of positive, negative, and indeterminate decision differences.
+
+This can fit a conceptual/governance research project without claiming empirical validation. If a later empirical component is proposed, its method and data would need separate design and authorization.
+
+**Current conclusion:** The broad procedural gap is substantially closed by the Welsh Government, OECD, WEF, GPA, and related sources. The only remaining candidate is whether a separate target-specific AI-welfare assessment adds justified value to an already lawful intervention process. Novelty and necessity remain unproven.
+
+**Document status:** v1.0 — source-bounded requirements coverage matrix and narrowed residual research question.
+
+**Proposal revision:** Deferred pending the baseline-versus-augmented decision-impact test.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

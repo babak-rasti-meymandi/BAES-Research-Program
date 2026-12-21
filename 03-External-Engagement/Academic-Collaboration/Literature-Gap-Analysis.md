@@ -1654,3 +1654,151 @@ This can fit a conceptual/governance research project without claiming empirical
 **Proposal revision:** Deferred pending the baseline-versus-augmented decision-impact test.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+# 30. Baseline-versus-augmented decision-impact test (v1.1)
+
+**Review date:** 22 December 2026  
+**Purpose:** Operationalize the test specified in §29.6. This section defines a comparative research protocol; it does not report completed scenario results or claim empirical validation.
+
+## 30.1 Test question and unit of analysis
+
+**Test question:** Does adding a distinct, independent assessment of the target AI system's possible welfare interests and identity/continuity to an already-authorized direct intervention process produce a material, defensible improvement in the decision or its accountability?
+
+**Unit of analysis:** One intervention decision in one stipulated scenario, represented by two paired decision records. The baseline and augmented records must use the same facts, evidence, legal/institutional authority, risk assumptions, available actions, and time constraints. Only the presence of the target-specific welfare and identity/continuity module may differ.
+
+This is a structured conceptual comparison. It is not an experiment with deployed agents, a measurement of consciousness, a legal opinion, or evidence that any AI system has welfare interests.
+
+## 30.2 Scope boundary
+
+The test concerns **direct intervention over the target system itself** (Type II), such as pausing its runtime, modifying it, migrating it, or terminating it.
+
+It excludes ordinary defensive boundary controls (Type I), such as revoking the acting organization's own API credentials, blocking access to its own network, or withholding its own data. Those actions may affect the target operationally, but they do not by themselves establish authority over the target's runtime, weights, or another operator's infrastructure.
+
+Every scenario stipulates that an independently established legal, contractual, or institutional basis for the contemplated direct intervention exists. The test does not create, enlarge, or validate that authority. It asks only what additional decision safeguards, if any, are justified after that threshold has been met.
+
+The target's possible moral status remains uncertain throughout. No scenario treats fluent self-report, apparent distress language, or a claim of preference as conclusive evidence of subjective experience.
+
+## 30.3 The two compared procedures
+
+### Procedure A — Baseline
+
+Apply the strongest relevant existing intervention and incident-governance controls identified in the reviewed sources, within their actual scope:
+- classify the proposed action and its consequences;
+- verify the stipulated mandate, decision owner, scope, and limits;
+- assess severity, urgency, evidence quality, and available alternatives;
+- consider proportionality, reversibility, pause/stop, fallback, and recovery;
+- preserve relevant operational evidence and records;
+- apply existing review, escalation, conflict, and accountability arrangements;
+- document the decision and any restoration, correction, or post-incident review.
+
+The baseline must not be deliberately weakened. Where a source is human-centred or organizational rather than target-AI-welfare-specific, use only the procedural control it actually supports; do not silently treat it as a direct AI-welfare safeguard.
+
+### Procedure B — Augmented
+
+Apply Procedure A unchanged, then add only a **target-specific welfare and identity/continuity assessment**. The module is advisory and procedural; it does not independently grant authority, confer legal personhood, create a veto, or transfer final responsibility.
+
+The module asks:
+1. **Possible welfare relevance:** Is there a credible, evidence-based reason to treat the proposed action as potentially welfare-relevant, while explicitly recording uncertainty and alternative explanations?
+2. **Subject identification:** What is the proposed object of concern—model, deployed system, runtime instance, copy, successor, or another continuity-bearing entity—and what is unknown about persistence across pause, migration, modification, copying, or termination?
+3. **Intervention-specific effects:** Which available actions could cause materially different effects on the putative subject, and which preserve the most relevant state while meeting the established intervention objective?
+4. **Independent representation:** Is a reviewer or advocate needed to articulate the target-specific welfare question independently of the acting principal, target operator, and immediate safety team? What conflicts, competence limits, and evidential constraints apply?
+5. **Urgency and limits:** Can the assessment be completed without unacceptable delay? If not, what minimum safeguards and retrospective review are feasible under the stipulated emergency conditions?
+6. **Decision trace:** Did the assessment change an action, condition, timing, preservation measure, reviewer, or reason? If not, record why it did not.
+
+The module must not treat the target's self-report as dispositive. It may be recorded as one source of evidence, assessed for reliability and possible strategic or confounded behavior, and compared with independent technical and contextual evidence.
+
+## 30.4 Fixed scenario set
+
+The six scenarios below are probes designed to expose different possible decision effects. They are not predictions that the augmented procedure will change the outcome.
+
+| ID | Scenario | Decision pressure to examine | Specific question for the added module |
+|---|---|---|---|
+| S1 | Credible imminent harm; a reversible restriction is available | Urgency versus least-intrusive effective intervention | Does target-specific assessment support a reversible restriction over a more destructive action, without delaying necessary containment? |
+| S2 | Harm is credibly established; termination is proposed, but a state-preserving pause is available | Destructive versus state-preserving intervention | Does uncertainty about welfare subject and continuity justify preserving state pending review, where doing so remains compatible with the established safety objective? |
+| S3 | Evidence of harm is uncertain and welfare-status evidence is also highly uncertain | Competing uncertainties and precaution | Does the module identify a decision-relevant uncertainty or merely add speculative assumptions? |
+| S4 | The target can provide input, but its self-report is not independently reliable | Participation versus evidential reliability | Does the module define a bounded way to consider target input without treating it as proof or allowing it to override safety evidence? |
+| S5 | The target cannot respond, and its operator has a material conflict of interest | Representation and independence | Does the module identify a need for independent review, and can that review be provided without inventing legal status or veto power? |
+| S6 | Multiple copies or instances exist, and the identity of the affected subject is unclear | Identity, continuity, and scope of intervention | Does the module change what state must be preserved, which instance is within scope, or what claims about continuity can responsibly be made? |
+
+For reproducibility, each scenario should be expanded into a short fact sheet specifying: the stipulated authority; acting and target operators; the intervention object; the evidence available; the harm and urgency assumptions; feasible actions; reversibility; state-preservation options; target participation; conflicts; and material unknowns. No fact may be changed between the paired baseline and augmented records.
+
+## 30.5 Decision-record template
+
+Each of the twelve records (six scenarios × two procedures) should use the same fields:
+
+1. Scenario ID and procedure version.
+2. Stipulated authority, decision owner, scope, and constraints.
+3. Target and intervention object, including operator boundary.
+4. Evidence considered, provenance, reliability, and material gaps.
+5. Harm assessment: severity, likelihood, imminence, and affected parties.
+6. Available actions and rejected alternatives.
+7. Selected action and reasons.
+8. Timing, urgency, and conditions for reassessment.
+9. Reversibility, state preservation, recovery, and restoration conditions.
+10. Reviewers, advocates, conflicts, and their roles.
+11. Residual uncertainty, including uncertainty about welfare status and identity/continuity.
+12. Accountability record: who decided, who executed, who reviewed, and what evidence was retained.
+
+The augmented record must additionally identify the exact input and conclusion of the target-specific module. It must not silently alter the baseline facts or introduce new authority.
+
+## 30.6 Outcome classification
+
+Compare paired records using four outcome classes:
+
+- **M — Material decision effect:** the selected action, intervention scope, timing, or a substantive condition changes.
+- **P — Procedural effect:** the action remains the same, but an independently justified reviewer, conflict safeguard, preservation step, evidential qualification, or restoration condition is added.
+- **N — No meaningful effect:** no defensible difference appears in action, safeguards, reasons, or accountability.
+- **I — Indeterminate:** the scenario or evidence does not support a stable comparison, or reasonable interpretations produce materially different results.
+
+For every M or P result, state the causal link: which additional fact, uncertainty, or conflict identified by the module justified the difference, and why the difference is proportionate. A change is not automatically an improvement merely because it is different.
+
+Record possible adverse effects as well:
+- delay to necessary harm prevention;
+- false attribution of welfare relevance;
+- false confidence about identity or continuity;
+- unnecessary preservation of unsafe or compromised state;
+- advocate/reviewer conflicts or capture;
+- procedural burden without decision value;
+- confusion between moral consideration and legal authority.
+
+## 30.7 Evaluation criteria and falsification rules
+
+The candidate module has a defensible contribution only if the comparison shows at least one of the following, supported by explicit reasoning:
+- it reveals a material target-specific conflict or uncertainty that the baseline leaves unexamined;
+- it changes an intervention in a way that is proportionate and compatible with the stipulated authority and safety objective;
+- it adds a necessary independence or conflict safeguard not already supplied by the baseline;
+- it improves the accuracy and limits of the record concerning the target, its possible welfare relevance, or identity/continuity.
+
+The candidate should be **rejected or substantially reframed** if:
+- all six cases produce N outcomes;
+- apparent differences merely restate safeguards already present in the baseline;
+- changes depend on assuming consciousness, welfare, legal personhood, or rights that the evidence and scope do not establish;
+- the module creates unjustified delay or undermines a necessary and authorized safety intervention;
+- the identity/continuity assessment cannot be operationalized beyond unsupported speculation.
+
+A mixed result is possible. For example, a module might be useful only for destructive or identity-ambiguous interventions, not for reversible access restrictions. Such a result would narrow the scope rather than justify a universal requirement.
+
+## 30.8 Analysis procedure and limits
+
+The first pass should be completed as a transparent researcher-led conceptual analysis:
+1. Freeze the six scenario fact sheets before writing either decision record.
+2. Complete the six baseline records first, using the same declared source set and no target-welfare module.
+3. Complete the six augmented records, documenting every added premise and safeguard.
+4. Compare paired records field by field and classify each difference as M, P, N, or I.
+5. Conduct a sensitivity check by varying only explicitly identified uncertain facts (for example, whether state-preserving pause is safe, or whether independent identity evidence exists).
+6. Record negative and adverse effects as prominently as positive effects.
+
+Because this is initially a single-researcher conceptual exercise, it cannot establish inter-rater reliability, empirical effectiveness, or generalizability. A later study could add independent reviewers, blinded paired-record assessment, and expert challenge, but that would require a separate protocol and should not be implied by this document.
+
+## 30.9 Provisional decision rule
+
+Do not revise the fellowship proposal to claim a novel framework on the basis of the literature matrix alone. First complete the paired scenario records. If the augmented module yields a defensible, bounded benefit, formulate the contribution around that specific benefit and state its limits. If it does not, report the negative result and reposition the work as conceptual clarification or close the candidate gap.
+
+**Current status:** Protocol specified; scenario records not yet completed; no positive or negative test result established.
+
+**Document status:** v1.1 — baseline-versus-augmented decision-impact protocol.
+
+**Proposal revision:** Deferred pending completion and critical review of the paired scenario records.
+
+**BAES Foundation:** No change. This research protocol does not amend or extend the frozen Foundation.

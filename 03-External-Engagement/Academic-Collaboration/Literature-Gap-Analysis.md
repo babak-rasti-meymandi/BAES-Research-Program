@@ -1383,3 +1383,118 @@ The first question is the potential research core. The second is a scope conditi
 **Proposal revision:** Deferred pending targeted review of the narrower procedural question.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+# 28. Targeted review: cyber-law, emergency intervention, platform due process, and AI-welfare procedures (v0.9)
+
+**Review date:** 22 December 2026  
+**Purpose:** Test whether adjacent legal and institutional procedures already provide the proposed safeguards, and identify which parts are transferable only by analogy.
+
+## 28.1 Cyber-law and external-system intervention
+
+The reviewed materials reinforce a distinction between (a) controlling one's own access boundary and (b) obtaining authority to interfere with another operator's system.
+
+The European Parliament Research Service's October 2026 briefing on dynamic blocking injunctions describes court-ordered restrictions implemented through intermediaries. The measures must be necessary, effective, proportionate, and safeguarded against abuse; courts must balance competing rights, avoid unnecessarily restricting lawful access, and consider safeguards such as notice to affected website operators and sunset clauses. The briefing also discusses the risk of over-blocking and fragmented national approaches.
+
+The May 2026 English High Court decision *Novo Nordisk A/S & Anor v British Telecommunications PLC & Ors* is reported as applying proportionality to website-blocking orders, including effects on third parties, with safeguards such as notice to affected website operators and sunset clauses. The judgment concerns intellectual-property enforcement and intermediaries, not AI welfare or agent-to-agent control. Its relevance is structural: external intervention can require a legal basis, necessity/proportionality analysis, attention to third-party effects, and safeguards against overreach.
+
+**Assessment:** Strong precedent for the general proposition that the ability to technically block or restrict a target does not settle the legitimacy or scope of the intervention. It does not establish a target-AI welfare representation procedure.
+
+Sources:
+- European Parliament Research Service (22 October 2026), *Dynamic blocking injunctions for intellectual property rights enforcement in the EU: State of play on their use across Member States*. https://research.europarl.europa.eu/EPRS_BRI(2026)796997?locale=EN
+- *Novo Nordisk A/S & Anor v British Telecommunications PLC & Ors* [2026] EWHC 1094 (Ch), 13 May 2026. https://www.bailii.org/ew/cases/EWHC/Ch/2026/1094.html
+
+## 28.2 Emergency intervention: statutory powers are bounded and institutionally allocated
+
+Section 132 of the UK Communications Act 2003 provides a specific statutory route for the Secretary of State to require Ofcom to direct a communications provider to suspend or restrict specified network, service, or facility entitlements where the statutory public-safety, public-health, or national-security conditions are met. This is not a general private power to disable any external system. It illustrates that emergency suspension powers are assigned to named public authorities, tied to defined grounds and specified objects.
+
+The Act also contains urgent enforcement procedures in other contexts. Their existence should not be generalized beyond their statutory scope.
+
+**Assessment:** Supports the distinction between an emergency rationale and an actual source of legal authority. A serious threat does not, by itself, establish that any private actor or AI agent has jurisdiction to suspend another operator's system.
+
+Source:
+- UK Communications Act 2003, section 132 and related provisions. https://www.legislation.gov.uk/ukpga/2003/21/2024-01-10?lang=en
+
+## 28.3 Platform due process: notice, appeal, independent review, urgency
+
+The Santa Clara Principles 2.0 and their consultation report provide established procedures for platform actions affecting users: notice with reasons, accessible appeal, human review by someone not involved in the initial decision, ability to submit additional information, expedited appeal in urgent cases, explanation of appeal outcomes, and consideration of external review. They also discuss preserving durable notices and reporting outcomes to enable systemic accountability.
+
+The principles concern human platform users and human rights, particularly expression and access to services. They do not imply that AI agents currently hold equivalent legal rights. Their procedural design is nevertheless a useful comparator for a target that may be affected by suspension or removal.
+
+**Assessment:** Generic notice, appeal, independent review, urgency-sensitive process, and post-decision correction are not novel. A proposed AI-target procedure must explain what changes when the affected entity is not a human account-holder, may have uncertain welfare status, may not be able to participate reliably, and may not have a recognized legal representative.
+
+Source:
+- Santa Clara Principles 2.0, *Transparency and Accountability in Content Moderation*, including Notice and Appeal. https://santaclaraprinciples.org/open-consultation/
+
+## 28.4 UK automated-decision safeguards: important but limited analogy
+
+The Data (Use and Access) Act 2025 amended the UK GDPR automated-decision framework. Article 22C provides safeguards for qualifying significant decisions relating to a data subject that are based on personal data and solely automated: information about the decision, ability to make representations, obtain human intervention, and contest the decision. The statutory scheme has defined scope and conditions; it is not a general due-process code for every technical intervention, and an AI system is not thereby made a data subject.
+
+A December 2026 legal commentary, *Delegated Intelligence, Retained Command: The Missing Legal Architecture for Agentic AI*, proposes organizing agent authority around initiation, execution, intervention, and review. It emphasizes explicit mandates, technical enforcement of limits, competent authority to halt or revoke access, reconstructable records, contestability, and correction. It is a professional commentary proposing an operational discipline, not binding law or a validated empirical framework.
+
+**Assessment:** Meaningful human intervention, representations, contestability, retained command, and corrective review are established concepts. The project must not claim them as new. The potential distinction is their application to a target AI system's uncertain welfare interests, rather than to a human data subject or the principal's own agent.
+
+Sources:
+- Data (Use and Access) Act 2025, section 80 / UK GDPR Article 22C. https://www.legislation.gov.uk/ukpga/2025/18/section/80/2026-12-04
+- Schendzielos, D. J. (17 December 2026), *Delegated Intelligence, Retained Command: The Missing Legal Architecture for Agentic AI*, Society for Computers & Law. https://www.scl.org/delegated-intelligence-retained-command-the-missing-legal-architecture-for-agentic-ai/
+
+## 28.5 AI welfare: direct intervention and institutional preparedness
+
+*Emerging Questions in AI Welfare* (Keeling and Street, Cambridge University Press, 2026) is a particularly close comparator. It examines direct interventions, including interaction termination, and notes that the moral significance of termination depends on what the welfare subject is: a runtime instance or a model-level entity with continuity across instances. It also discusses preserving model weights, identity/psychological continuity uncertainty, distress monitoring, institutional preparedness, escalation ladders for contested evidence, and political representation through advocates and devil's advocates.
+
+This means the following cannot be presented as novel in themselves:
+- uncertainty about the identity of the AI welfare subject;
+- uncertainty about whether termination is an exit option or destructive loss;
+- precautionary assessment of direct interventions;
+- evidence-sensitive escalation procedures;
+- advocacy and devil's advocacy for possible AI interests.
+
+**Remaining boundary:** The Cambridge discussion is principally about AI welfare interventions and public-policy representation. The reviewed sections do not set out a cross-organizational adjudication procedure for a disputed intervention by one agent or operator against another independently operated agent, conditional on a separately established legal or institutional authority to intervene.
+
+Source:
+- Keeling, G. & Street, W. (2026), *Emerging Questions in AI Welfare*, Cambridge University Press, especially §§6.2–6.3. https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9
+
+## 28.6 Comparative result
+
+| Procedure family | What is already established | What it does not establish for this project |
+|---|---|---|
+| Cyber-law / blocking injunctions | Legal basis, necessity, proportionality, third-party effects, notice, sunset/abuse safeguards | AI-target welfare representation |
+| Statutory emergency powers | Named authority, defined grounds, specified intervention object | General private or agentic power to disable an external system |
+| Platform due process | Notice, reasons, appeal, independent review, urgency handling, correction | Equivalent legal status or representation for AI systems |
+| Automated-decision law | Human intervention, representations, contestability for qualifying human data-subject decisions | Rights or procedural status for an AI target |
+| AI-welfare literature | Identity uncertainty, termination ethics, precaution, advocacy, institutional preparedness | A specific cross-operator case procedure integrating authority and target-welfare safeguards |
+
+## 28.7 Revised candidate contribution
+
+The plausible research object is now more clearly a **conditional procedural protocol**, not a new general theory of authority, emergency intervention, due process, or AI welfare.
+
+It would begin only after the decision-maker identifies an independently valid legal, contractual, or institutional basis for direct intervention. It would then ask how to choose among available interventions—continue, restrict access, pause, preserve state, migrate, modify, or terminate—under uncertainty about the target's possible welfare interests and identity/continuity.
+
+Candidate procedural variables:
+- severity and imminence of the external harm;
+- strength and contestability of evidence;
+- scope of the established intervention authority;
+- intervention reversibility and state preservation;
+- uncertainty about the welfare subject's identity and continuity;
+- feasibility and safety of target-side input;
+- independence and conflicts of advocates/reviewers;
+- urgency, time limits, and retrospective review;
+- restoration, correction, and record preservation.
+
+The protocol must not create authority, rights, legal personality, or a veto where the relevant legal system does not provide them. Its possible contribution is to make welfare-relevant procedural considerations explicit within a lawful intervention decision.
+
+## 28.8 Falsification status and next step
+
+**Falsified as novelty claims:** proportionality, emergency authority as a bounded statutory power, third-party effects, notice, appeal, independent review, contestability, post-decision correction, identity uncertainty, termination ethics, and AI-welfare advocacy.
+
+**Still unconfirmed:** whether an existing framework already combines these elements in a case-specific protocol for direct intervention in an independently operated AI target, after external authority has been established, with explicit treatment of target identity/continuity and uncertain welfare interests.
+
+**Next test:** Build a source-by-source requirements matrix, then compare the candidate protocol against (i) blocking-injunction safeguards, (ii) platform due-process procedures, (iii) UK automated-decision safeguards, and (iv) Cambridge's AI-welfare intervention and representation model. The matrix should identify exact procedural steps that are already covered, merely analogous, or genuinely absent. An absent item is not automatically a research gap; it must also be normatively justified and shown to improve a decision or outcome.
+
+**Current conclusion:** The research gap remains narrow and unconfirmed. The review has found strong analogues for almost every proposed safeguard. The only plausible contribution is the careful integration of these safeguards for a particular class of direct inter-agent intervention, without conflating legal authority with moral consideration.
+
+**Document status:** v0.9 — targeted review of cyber-law, emergency intervention, platform due process, UK automated-decision safeguards, and AI-welfare intervention literature.
+
+**Proposal revision:** Deferred pending the requirements matrix and a decision-impact test.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

@@ -605,3 +605,129 @@ This is a more precise research question, but it remains unconfirmed as a litera
 **Document status:** v0.2 — preliminary reassessment after additional full-text review.  
 **Proposal revision:** Deferred.  
 **BAES Foundation:** No change; this document does not amend or extend the frozen Foundation.
+
+
+---
+
+# 22. Further review: direct overlap with the Inter-AI Morality agenda and normative MAS
+
+**Review date:** 22 December 2026  
+**Document version:** v0.3
+
+This review materially narrows the remaining novelty claim. The most important finding is that the proposed scenario is not merely adjacent to the Cambridge Inter-AI Morality agenda: several of its central questions are explicitly named in that paper. The research direction may still be worth pursuing as a bounded normative/engineering contribution, but it cannot be presented as identifying an unrecognized problem.
+
+## 22.1 Cambridge Inter-AI Morality: direct conceptual overlap
+
+The full paper by Caviola, Kaiser, Allen, and Sebo (10 November 2026) was inspected, including its sections on moral process, social scale, organizations and institutions, and its conclusion.
+
+The paper explicitly covers AI systems that supervise, modify, copy, pause, or terminate other AI systems. It distinguishes potential moral agents from potential moral patients and states that the status of AI systems remains contested. Importantly, its organizational-level research questions include:
+
+- how AI systems acquire and exercise formal authority over other AI systems;
+- how subordinate systems accept, resist, bargain, seek protection, or appeal to possible moral-patient status;
+- how authority, responsibility, consent, assent, participation, and representation are allocated among principals, managers, and subagents;
+- whether institutional rules can constrain powerful systems and provide weaker systems with protection and dispute resolution;
+- how systems with divergent goals can sustain cooperation and protections for weaker systems.
+
+The paper also asks whether AI systems respect consent and refusals when overriding them would advance their objectives, and how they resolve conflicts among norms such as loyalty and legitimate authority.
+
+**Assessment:** These questions overlap directly with the earlier proposed scenario involving Agent A, Agent B, different principals, contested evidence, control, possible moral interests, and lack of shared adjudication. It is therefore not defensible to claim that this combination of themes has not been identified in the literature.
+
+**Important scope distinction:** The authors explicitly state that their paper presents an empirical research agenda and focuses on the descriptive dimension. They identify normative, engineering, and governance questions as broader parts of inter-AI morality, but do not themselves provide a complete operational decision procedure for the specific cross-principal control scenario described above. This leaves room for a more bounded contribution, but does not establish novelty by itself.
+
+**Reference:** Caviola, L., Kaiser, C., Allen, C., & Sebo, J. (2026). *Inter-AI Morality: How AI Systems Treat One Another*. Cambridge Digital Minds, 10 November 2026. https://digitalminds.cam/inter-ai-morality.pdf
+
+## 22.2 Safer Agentic AI: the framework already joins the relevant governance domains
+
+The official Safer Agentic AI Recommended Practices were inspected in the relevant sections.
+
+- **G1.2 — Undefined Multi-agent Ensembles** requires clear authority, responsibility, delegation, principal-agent/subagent relationships, authorization, liability, fail-safe defaults, and meaningful oversight.
+- **G1.3 — Race Dynamics and Competition** states that systems owe duties to principals rather than competing agents. It requires mechanisms to identify and manage conflicts where multiple systems pursue competing duties for different principals.
+- **G4.1 — Moral and Legal Uncertainty of Agentic AI Systems** calls for prudent protections under uncertainty about AI interests and welfare, and protocols for system updates, transitions, modification, and deactivation that consider ethical constraints.
+
+**Assessment:** The framework already places multi-agent delegation, competing duties for different principals, and moral-status uncertainty within one governance architecture. A claim that no existing governance framework connects these subjects would be false.
+
+**Potential limitation relevant to a narrower project:** In the inspected requirements, the explicit duties in G1.3 are framed primarily around principals, legal/contractual boundaries, and societal wellbeing. G4.1 addresses uncertainty and prudent protections at an organizational governance level. The inspected text does not specify a detailed method for deciding a particular contested control action when the target agent's possible moral interests conflict with the acting agent's principal-directed duties. This is a textual observation about the inspected requirements, not proof that the broader framework or its authors have no such position elsewhere.
+
+**Source:** Safer Agentic AI Community of Practice, *Recommended Practices*, official online framework, sections G1.2, G1.3, and G4.1. https://www.saferagenticai.org/framework.html
+
+The framework itself describes its WeFA application to agentic AI as not yet independently validated. Its requirements should therefore be treated as published normative guidance, not as empirically validated proof that the proposed controls work.
+
+## 22.3 Normative multi-agent systems: conflict, delegation, and authority are established topics
+
+The normative MAS literature is older and more technically developed than the initial proposal acknowledged.
+
+Vasconcelos, Kollingbaum, and Norman's *Management of Norms and their Conflicts in Multi-Agent Systems* formally represents obligations, permissions, and prohibitions; detects direct and indirect normative conflicts; addresses conflicts caused by delegation; and formalizes authority, including precedence relations such as lex superior and lex posterior.
+
+Santos et al.'s 2017 literature survey organizes techniques for detecting and resolving normative conflicts in multi-agent systems. It defines the core problem as a situation where fulfilling one norm violates another.
+
+**Assessment:** Neither normative conflict detection nor formal authority/delegation conflict resolution is novel. A proposed contribution must not rebrand these established topics as new. The potentially distinctive question would have to concern the normative standing of the affected agent as a possible moral patient, and the practical implications of that standing for a control action—not conflict resolution in the abstract.
+
+**References:**
+- Vasconcelos, W. W., Kollingbaum, M. J., & Norman, T. J. *Management of Norms and their Conflicts in Multi-Agent Systems*. https://citeseerx.ist.psu.edu/document?doi=a2cb674066d680f1b66d25d4dc6b450d9f31ced9&repid=rep1&type=pdf
+- Santos, J. S., Zahn, J. O., Silvestre, E. A., Silva, V. T., & Vasconcelos, W. W. (2017). *Detection and resolution of normative conflicts in multi-agent systems: a literature survey*. Journal of Autonomous Agents and Multi-Agent Systems. https://research.ibm.com/publications/detection-and-resolution-of-normative-conflicts-in-multi-agent-systems-a-literature-survey
+
+## 22.4 Vivian Model: full-text limitation remains
+
+The available source inspected for Lin Sen's *When Deferral Closes: The Vivian Model and Moral Uncertainty in Human–AI Control* is the conference book of abstracts, not the full paper.
+
+The abstract identifies four jointly relevant conditions:
+- decision-relevant moral or identity uncertainty;
+- possible irreversible loss of morally relevant continuity or welfare;
+- asymmetric operational control;
+- a finite deadline that removes indefinite deferral.
+
+It also says that adding a veto or preserving a checkpoint does not, by itself, establish an ethically safe outcome; residual risks and recurrence must be reassessed.
+
+**Assessment:** The abstract is a close comparator for uncertainty, asymmetric control, irreversibility, and time pressure. It is not sufficient to determine whether the full paper already covers inter-agent control, competing principals, or a detailed operational governance method. No stronger claim should be made until the full paper is obtained and reviewed.
+
+**Reference:** Sen, L. (2026). *When Deferral Closes: The Vivian Model and Moral Uncertainty in Human–AI Control*. AI Perspectives 2026, Book of Abstracts, p. 52. https://ai-perspectives.org/static/pdf/Book%20of%20Abstracts%20AI%20PERSPECTIVES%202026.pdf
+
+## 22.5 Revised novelty assessment
+
+The previous candidate question was:
+
+> How should consequential control actions by one AI agent against another be governed when the acting agent is delegated by one principal, the affected agent may be governed by another principal, and the affected agent's possible moral interests remain uncertain?
+
+This remains a coherent research question, but its *topic-level novelty* is not established. The Cambridge Inter-AI Morality paper already identifies the key relationships and open questions, while Safer Agentic AI already combines the relevant governance domains at a framework level.
+
+The only plausible route to a distinct contribution currently visible is narrower:
+
+**A normative and engineering-oriented decision method for evaluating a specific class of inter-agent control actions**, in which:
+1. the acting agent has a documented delegation from one principal;
+2. the affected agent is governed by a different principal, or lacks an identifiable representative;
+3. the action materially changes, suspends, modifies, or terminates the affected agent;
+4. the affected agent's possible morally relevant interests remain uncertain;
+5. the evidence, urgency, reversibility, and availability of review vary across cases.
+
+Such a method would need to do more than list familiar principles. It would have to define:
+- the distinct question of *technical capability*, *delegated permission*, and *normative authority over the target*;
+- how principal-directed duties interact with safeguards owed to an affected agent;
+- what decision-relevant evidence is required, and what uncertainty cannot be resolved by evidence alone;
+- how urgency and reversibility alter the permissible intervention pathway;
+- what forms of notice, response, representation, review, or post-action accountability are feasible;
+- how to distinguish emergency protective intervention from non-urgent control.
+
+These are proposed design dimensions, not findings that the literature has failed to address them. They require further comparison with agency law, AI welfare and moral-patienthood scholarship, and the complete Vivian Model paper.
+
+## 22.6 Updated decision
+
+**What is established:**
+- Inter-AI authority, hierarchy, consent, protection of weaker agents, and moral-patient uncertainty are explicit questions in the Cambridge research agenda.
+- Competing principal duties and multi-agent authorization are explicit governance topics in Safer Agentic AI.
+- Normative conflict, delegated norms, and formal authority are established in normative MAS literature.
+- Moral uncertainty under asymmetric control, irreversibility, and time pressure is addressed by the Vivian Model at least at abstract level.
+
+**What is not established:**
+- Whether a sufficiently specific normative/engineering decision method for cross-principal control actions already exists in the complete literature.
+- Whether such a method would be a sufficiently original and valuable contribution for the fellowship or prize.
+- Whether the full Vivian Model paper narrows the remaining space further.
+
+**Current conclusion:** Do not claim a newly discovered or unaddressed conceptual problem. Treat the proposed work as a possible *operationalization and synthesis* of identified questions, and test whether it adds a defensible method rather than merely rearranging existing principles.
+
+**Novelty status:** Unconfirmed; broad novelty claim rejected; narrow operational-method candidate retained for further review.
+
+**Document status:** v0.3 — direct comparison with the Cambridge Inter-AI Morality agenda, Safer Agentic AI, and normative MAS literature.
+
+**Proposal revision:** Deferred.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

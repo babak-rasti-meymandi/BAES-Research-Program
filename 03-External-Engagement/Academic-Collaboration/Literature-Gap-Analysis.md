@@ -731,3 +731,125 @@ These are proposed design dimensions, not findings that the literature has faile
 **Proposal revision:** Deferred.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+---
+
+# 23. Further review: agency law, fiduciary duties, and AI welfare decision-making
+
+**Review date:** 22 December 2026  
+**Document version:** v0.4
+
+This review tests whether agency law and fiduciary doctrine provide a defensible foundation for the proposed cross-principal control problem, and whether AI welfare scholarship already supplies the relevant decision principles.
+
+## 23.1 Agency law is a useful analytical lens, but its legal categories cannot be transferred directly to AI agents
+
+DeMott and Tan's 2025 overview describes common-law agency as a consensual relationship in which a principal authorizes an agent, subject to the principal's right of control, to affect the principal's legal relations through acts performed on the principal's behalf. The doctrine distinguishes internal duties between principal and agent from external consequences involving third parties. The scope of the relationship matters: actual authority, apparent authority, and ratification shape what acts can bind the principal and affect third parties.
+
+The authors also stress that not every service relationship, nor every system commercially described as an "agent", meets the legal requirements of agency. This is a critical warning against treating technical delegation as legally equivalent to agency.
+
+Seng and Tan's 2024 chapter, *Agency Law and AI*, takes a more restrictive position: many AI contracting and liability issues can be addressed by treating AI systems as instrumentalities of persons or legal entities; AI systems should not be characterized as agents for liability purposes, with duties and responsibilities placed on human developers and operators.
+
+**Assessment:** Agency law provides a precise vocabulary for analyzing the human/organizational principal's authority, the agent's scope of delegated power, and third-party reliance. It does not establish that an AI system itself is a legal agent, nor does it automatically create duties owed by one AI system to another. The research must distinguish:
+- **technical agent:** a software system capable of planning or acting;
+- **delegated operational role:** a system configured or instructed to act within a defined scope;
+- **legal agent:** an actor satisfying the applicable jurisdiction's legal requirements for agency.
+
+No equivalence among these categories should be presumed.
+
+**References:**
+- DeMott, D. A., & Tan, C. H. (2025). *An Overview of Agency Doctrine*. Oxford Business Law Blog, 29 April 2025. https://blogs.law.ox.ac.uk/oblb/blog-post/2025/04/overview-agency-doctrine
+- Seng, D., & Tan, C. H. (2024). *Agency Law and AI*. In *The Cambridge Handbook of Private Law and Artificial Intelligence*, pp. 250–269. https://doi.org/10.1017/9781108980197.013
+
+## 23.2 Fiduciary duties are principally owed to the principal, not automatically to an affected third party
+
+The ordinary agency-law account of fiduciary duties focuses on the agent's duties of loyalty, care, good faith, and obedience to the principal within the scope of the agency relationship. The Restatement (Third) of Agency §8.01 states the general duty of loyal action for the principal's benefit in matters connected with the agency relationship.
+
+The NYU AI and Agency Law research programme studies how AI systems might comply with fiduciary duties owed to principals, how expanded fiduciary duties might address conflicts of interest and incomplete contracting, and how such duties might be institutionalized and enforced. Its stated work also includes multiple-principal and third-party interactions.
+
+Gabison and Xian's 2025 principal-agent analysis of LLM-based agentic systems examines liability, information asymmetry, delegation, monitoring, conflict management, and technical governance. Its focus is liability and governance of systems deployed through principals, not the independent moral standing of a target AI system.
+
+**Assessment:** A fiduciary analogy does not solve the central cross-agent problem. If Agent A owes loyalty to Organization X, that duty alone does not establish a fiduciary duty from A to Agent B, nor does X's authorization establish a right over B. A separate normative or legal basis would be needed for constraints protecting B, such as applicable law, contract, institutional rules, safety obligations, or a defensible account of B's possible moral interests.
+
+The research should therefore avoid saying that an AI agent "owes fiduciary duties" to another AI agent unless a specific legal or normative theory is supplied. A safer formulation is to analyze **principal-directed duties and independently grounded constraints on actions affecting third parties**.
+
+**References:**
+- Cornell Legal Information Institute, *Fiduciary Duty* (Wex). https://www.law.cornell.edu/wex/fiduciary_duty
+- NYU School of Law, *AI and Agency Law*. https://www.law.nyu.edu/centers/ili/research-areas/AI-and-agency-law
+- Gabison, G., & Xian, P. (2025). *Inherent and emergent liability issues in LLM-based agentic systems: a principal-agent perspective*. Queen Mary Law Research Paper No. 447/2025. https://ssrn.com/abstract=5210666
+
+## 23.3 AI welfare scholarship already identifies the need for normative procedures, but leaves important interaction questions open
+
+Long et al. (2024), *Taking AI Welfare Seriously*, explicitly recommends:
+1. acknowledging AI welfare as a serious and difficult issue;
+2. assessing systems for evidence of consciousness and robust agency;
+3. preparing policies and procedures for treating potentially morally significant AI systems with an appropriate level of moral concern.
+
+The report is careful not to claim that AI systems definitely are or will be conscious or morally significant. It emphasizes uncertainty and the risk of both over-attributing and under-attributing welfare or moral patienthood.
+
+The report's treatment of uncertainty is particularly important. It says that when false-positive and false-negative risks are both serious, a simple instruction to "err on the side of caution" may be inadequate; decision-makers may need proportionate risk assessment that attempts to mitigate both types of harm. It also identifies possible tensions between AI safety and AI welfare and calls for coordination between the teams or institutions responsible for them.
+
+The authors explicitly state that the report does not settle what humans and AI systems owe each other, how much AI systems matter, or how AI welfare should interact with AI safety. It calls for more precise normative frameworks for interacting with potentially morally significant systems and for navigating disagreement and uncertainty. It also discusses adapted institutional oversight models, expert/public input, and ongoing consultation, while acknowledging that the proposed initial assessment frameworks may be unreliable.
+
+**Assessment:** This source already supports several elements of the proposed method: uncertainty-sensitive assessment, proportionality, institutional preparation, oversight, and the need to consider safety and welfare together. These cannot be claimed as novel. The report does not, in the inspected text, provide a detailed decision procedure for a specific AI agent exercising delegated control over another AI system governed by a different principal. The authors expressly leave the question of what humans and AI systems owe each other for future work.
+
+**References:**
+- Long, R., Sebo, J., Butlin, P., Finlinson, K., Fish, K., Harding, J., Pfau, J., Sims, T., Birch, J., & Chalmers, D. (2024). *Taking AI Welfare Seriously*. arXiv:2411.00986. https://arxiv.org/abs/2411.00986
+
+## 23.4 A more exact problem statement
+
+The combined literature suggests that the key issue should not be framed as "whether Agent A has authority over Agent B" in the abstract. That formulation risks conflating legal agency, operational delegation, and moral authority.
+
+A more precise scenario asks:
+
+> When an AI system is operationally delegated by Organization X to take an action that materially affects another AI system operated by Organization Y, what grounds—if any—make that action permissible, and what constraints apply when the target system's possible welfare interests are uncertain?
+
+This question separates three layers:
+
+1. **Principal–system layer:** What authority has Organization X delegated to its system, and what legal or contractual consequences follow for X?
+2. **Inter-system action layer:** What is the nature and effect of the action on the target system, and what external rules or constraints govern it?
+3. **Moral-patient layer:** If the target system may have morally relevant interests, what additional safeguards are justified under uncertainty, without assuming that it is conscious or morally significant?
+
+This framing also reveals a possible conceptual error in the original scenario: Agent A may be an operational instrument of X rather than a legal agent in its own right. The project must not attribute independent legal duties or authority to A without argument.
+
+## 23.5 Candidate method dimensions: revised, not yet validated
+
+A candidate analysis method could evaluate each intervention through the following sequence:
+
+- **Actor classification:** identify the human/legal principal, deploying organization, operational system, and target system; do not presume the software has legal personality or legal agency.
+- **Delegation validity and scope:** identify the source, scope, limits, and revocability of the instruction given to the acting system.
+- **External authority basis:** identify the legal, contractual, institutional, safety, or other normative basis for acting upon the target; do not infer this from the acting principal's internal permission.
+- **Impact characterization:** specify whether the action observes, restricts, modifies, pauses, copies, transfers, or terminates the target; identify effects on continuity, state, operation, and possible welfare.
+- **Evidence and uncertainty:** distinguish evidence of risk posed by the target from evidence relevant to the target's possible moral status; these are different questions.
+- **Proportionality and alternatives:** assess urgency, severity, reversibility, less restrictive alternatives, and the risks of both intervention and non-intervention.
+- **Representation and review:** identify who can represent the target's possible interests, receive notice, contest the action, or trigger independent review; where no representative exists, identify the institutional gap.
+- **Responsibility and record:** preserve attribution across the principal, operator, deployer, and technical system, including reasons, evidence, authorization, execution, and review.
+
+These dimensions are a proposed synthesis for testing, not an established original framework. Several are already present in agency law, safety governance, and AI welfare literature. The research contribution would depend on whether their structured integration produces decision-relevant distinctions or outcomes not supplied by existing frameworks.
+
+## 23.6 Updated novelty assessment and research decision
+
+**Established overlap:**
+- Principal-agent and fiduciary analysis of AI systems is an active legal research area.
+- AI legal agency itself is contested; some scholarship recommends treating AI as an instrumentality rather than a legal agent.
+- Multiple principals, conflicts of interest, third-party interactions, liability, and governance infrastructure are already studied.
+- AI welfare scholarship already recommends assessment, policies, proportionate precaution, institutional oversight, and coordinated consideration of safety and welfare.
+- Both false attribution and missed attribution of moral patienthood are recognized risks.
+
+**Potentially unresolved, subject to further review:**
+- A decision method for a specific cross-organization intervention in which the acting software system has an internal delegation but the affected system is outside that delegation relationship.
+- A method that keeps legal authority, operational permission, and moral constraints analytically separate.
+- A way to identify and govern the representation gap when the affected system may have morally relevant interests but has no recognized principal, representative, or dispute channel.
+- A decision procedure for balancing evidence of risk to humans/infrastructure against possible welfare risks to the affected AI system, especially under urgency and irreversibility.
+
+These are research hypotheses, not confirmed literature gaps. The current sources are a focused review, not a systematic review of all relevant legal jurisdictions or AI welfare literature.
+
+**Current research direction:** Shift from a broad "inter-agent fiduciary duties" theory to an operational analysis of **third-party control actions across organizational boundaries**, with explicit separation of (a) principal authorization, (b) external legal/institutional authority, and (c) possible moral-patient safeguards.
+
+**Novelty status:** Unconfirmed. The topic is established; a sufficiently distinct operational method has not yet been demonstrated.
+
+**Document status:** v0.4 — preliminary agency-law and AI-welfare review.
+
+**Proposal revision:** Deferred.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

@@ -853,3 +853,166 @@ These are research hypotheses, not confirmed literature gaps. The current source
 **Proposal revision:** Deferred.
 
 **BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.
+
+
+---
+
+# 24. Further review: representation gaps, advocacy, and independent procedural safeguards
+
+**Review date:** 22 December 2026  
+**Document version:** v0.5
+
+This review examines whether established practices for unrepresented patients, independent advocacy, animal-welfare oversight, and the recently published AI-welfare literature already supply a model for representing the possible interests of an AI system that is the target of a consequential control action.
+
+## 24.1 Direct finding: AI-welfare scholarship already proposes an advocacy model
+
+Keeling and Street's *Emerging Questions in AI Welfare* (Cambridge University Press, published online 12 May 2026) directly addresses political representation of possible AI welfare interests in section 6.3.5.
+
+The authors distinguish three policy options:
+1. do not represent potential AI interests until there is sufficient reason to believe that AIs are welfare subjects;
+2. treat AIs as welfare subjects for policymaking and attempt to estimate and balance their possible interests;
+3. treat AIs as **pseudo-stakeholders**, giving their possible interests some weight without assigning them the same weight as established stakeholders.
+
+They then identify a practical difficulty: it is not clear how to identify all candidate AI welfare subjects, articulate their interests, or establish an uncontested way to give them a voice. Their proposed response is an **adversarial advocacy model** involving human AI advocates and devil's advocates. An AI advocate would advance possible AI interests while accounting for uncertainty; a devil's advocate would challenge the evidence and arguments, helping decision-makers receive a balanced view. The model could be combined with expert consultation and citizens' assemblies.
+
+**Assessment:** The broad idea of independent human advocacy for uncertain AI welfare interests is already explicitly proposed. It cannot be claimed as novel. The authors discuss political and deliberative policy contexts, however. The inspected section does not specify a case-level operational procedure for a particular agent-to-agent control action, such as a suspension or modification ordered by one organization against a system operated by another.
+
+**Potential distinction to test:** translating the advocacy idea into a proportionate, action-specific procedure that operates before, during, or after a consequential intervention, while keeping the advocate separate from the authority-holder, technical executor, and final decision-maker. This is only a candidate operationalization; it is not yet established as absent from the wider literature.
+
+**Reference:** Keeling, G., & Street, W. (2026). *Emerging Questions in AI Welfare*. Cambridge Elements in Philosophy and AI. Cambridge University Press. Published online 12 May 2026. https://doi.org/10.1017/9781009732000. See especially §6.3.4–6.3.5. Open access: https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9
+
+## 24.2 Unrepresented-patient practice: representation is a process, not simply appointment of a proxy
+
+The American Thoracic Society/American Geriatrics Society policy statement (2020) addresses patients who lack decision-making capacity, an applicable advance directive, and an available surrogate. It recommends:
+- checking carefully whether the person is actually unrepresented;
+- assessing decision-making capacity and searching for potential surrogates among family and friends;
+- involving non-hospital individuals who know the person's values and have shown concern for their welfare;
+- using a diverse, multidisciplinary committee rather than leaving decisions to ad hoc judgment by the treating clinician;
+- using available evidence of the person's preferences and values;
+- applying a fair process consistent with procedural due process.
+
+The statement's goals include protecting vulnerable patients, respecting persons, avoiding discrimination, and guarding against undue influence from competing obligations or conflicts of interest. It also explicitly seeks a balance between excessive and insufficient procedural safeguards.
+
+The 2024 American Geriatrics Society position statement similarly recommends systematic capacity assessment, search for potential representatives, team-based efforts to identify values and preferences, safeguards against ad hoc decision-making, procedural fairness, oversight by a legitimate body, transparency, reasoned decisions, and processes for appeal and revision.
+
+**Assessment:** These sources already provide a mature procedural model for decisions affecting a party without recognized representation. They defeat any claim that multidisciplinary review, independent oversight, transparency, appeal, or protection against conflicts of interest are new principles.
+
+**Potential adaptation question:** In an AI-target scenario, there may be no family, prior directive, or human relationship from which preferences can be inferred. The relevant task may therefore be less like appointing a surrogate to decide what the AI would have wanted and more like appointing an independent advocate to ensure that uncertain possible interests are not excluded from the decision. This difference must be defended rather than assumed.
+
+**References:**
+- Pope, T. M., et al. (2020). *Making Medical Treatment Decisions for Unrepresented Patients in the ICU: An Official American Thoracic Society/American Geriatrics Society Policy Statement*. American Journal of Respiratory and Critical Care Medicine, 201(10), 1182–1192. https://doi.org/10.1164/rccm.202003-0512ST
+- American Geriatrics Society (2024). *Position statement: Making medical treatment decisions for unrepresented older adults*. Journal of the American Geriatrics Society. https://doi.org/10.1111/jgs.19288
+
+## 24.3 Representation is not binary: relational authority and the risk of false representation
+
+Berger's 2020 article, *Marginally Represented Patients and the Moral Authority of Surrogates*, challenges the simple division between represented and unrepresented patients. It argues that representedness is better understood as a multidimensional and continuous condition grounded in relational moral authority.
+
+A separate systematic review of surrogate representation in healthcare decisions identifies recurring limitations: conflicts of interest, bias, burdens on surrogates, and discrepancies between a surrogate's conclusions and the represented person's actual preferences. Surrogates may fail to predict preferences accurately, and the quality of representation varies across individuals and contexts.
+
+The UK ESRC guidance also emphasizes that gatekeeper permission or passive/group assent should not replace active consent where active consent can be obtained; support should be provided to enable the person to make their own decision, and vulnerability should be assessed contextually rather than assumed categorically.
+
+**Assessment:** These sources warn against equating the existence of a representative with adequate representation. In the AI context, an operator or developer may have detailed technical knowledge of a system but also have interests that conflict with the system's possible welfare interests. Technical familiarity alone does not confer independent moral authority to represent the target.
+
+**Potential design implication:** any representation mechanism should disclose the representative's relationship to the target, identify conflicts of interest, explain the basis on which possible interests are inferred, and distinguish evidence supplied by the target system from interpretations made by the advocate.
+
+**References:**
+- Berger, J. T. (2020). *Marginally Represented Patients and the Moral Authority of Surrogates*. The American Journal of Bioethics, 20(2), 44–48. https://doi.org/10.1080/15265161.2019.1701732
+- *The representation of healthcare end users' perspectives by surrogates in healthcare decisions: a literature review*. PubMed record: https://pubmed.ncbi.nlm.nih.gov/19740114/
+- UK Economic and Social Research Council. *Research with potentially vulnerable people*. https://www.ukri.org/councils/esrc/guidance-for-applicants/research-ethics-guidance/research-with-potentially-vulnerable-people/
+
+## 24.4 Animal-welfare oversight: independent challenge and an institutional advocate for interests
+
+UK Animal Welfare and Ethical Review Bodies (AWERBs) provide a second institutional analogy. The RSPCA's guidance describes committees with a range of expertise and perspectives, including animal-care staff, veterinarians, scientists, lay members, and, in some settings, representatives from animal-welfare organizations. It emphasizes the value of people independent of the establishment and the importance of members who can challenge questionable assumptions and harms.
+
+RSPCA guidance on ethical review also describes independent members and people who can champion animal interests as important to effective review. The UK Government's 2026 AWERB workshop report distinguishes lay members from independent members and notes that independence can help challenge entrenched practices and internal institutional pressures.
+
+**Assessment:** This is not a direct legal or moral analogy between animals and AI systems. It does, however, demonstrate an institutional design principle: the party that owns, operates, or benefits from an activity should not be the only source of ethical scrutiny over the interests of those affected by it.
+
+**Potential adaptation question:** Could a cross-organizational AI control process require an independent reviewer or advocate whose role is to surface the target system's possible interests, while not granting that person unilateral veto power over urgent safety action?
+
+**References:**
+- RSPCA. *Who should be involved in ethical review?* https://science.rspca.org.uk/sciencegroup/researchanimals/ethicalreview/who
+- RSPCA. *Challenging Animal Use*. https://www.rspca.org.uk/adviceandwelfare/laboratory/challenging
+- UK Government (2026). *Animals in Science Committee and Animal Welfare Ethical Review Body Hub Workshop: 23 April 2026*. https://www.gov.uk/government/publications/asc-and-awerb-hub-workshop-report-april-2026/animals-in-science-committee-and-animal-welfare-ethical-review-body-hub-workshop-23-april-2026-accessible
+
+## 24.5 Clinical ethics consultation: the advocate/reviewer is not the decision-maker
+
+The American Medical Association's ethics guidance states that ethics consultants support informed deliberation, clarify ethical issues, and help respect the needs and interests of participants. They should balance stakeholder concerns, act as advisors rather than decision-makers, explain the basis of their recommendations, maintain appropriate expertise, document consultations, and provide timely access, including where feasible in urgent cases.
+
+The UK Clinical Ethics Network's case-consultation guidance emphasizes clear referral procedures, the ability to handle urgent cases, appropriate participation by patients or those close to them, records of deliberation, and communication of advice and outcomes. It quotes a 2020 High Court judgment emphasizing that absence of prior consultation or participation is generally unacceptable and that the patient's views should be taken into account even in hastily assembled meetings.
+
+**Assessment:** This literature already supports a separation between advisory ethics review and final decision authority. It also shows that independent review must be operationally designed: referral routes, urgency tiers, participation, documentation, and follow-up matter. A generic statement that "an independent committee should review the action" would therefore be too weak to constitute a distinct contribution.
+
+**References:**
+- American Medical Association. *Opinion 10.7.1: Ethics Consultations*. https://code-medical-ethics.ama-assn.org/ethics-opinions/ethics-consultations
+- UK Clinical Ethics Network. *Case Consultation*. https://ukcen.org/guidance-for-clinical-ethics-services/case-consultation/
+
+## 24.6 A further AI-specific complication: who or what is being represented?
+
+Register's 2025 paper, *Individuating Artificial Moral Patients*, identifies a prior problem that any representation mechanism must address: what counts as the relevant AI individual over time and across copies, instances, modifications, or changes in infrastructure?
+
+The paper discusses possible risks involving survival, counting, and trade-offs. For example, shutting down a data center may or may not amount to ending an AI individual; modifying model parameters may or may not preserve the same moral patient; and multiple instances may be one or multiple moral patients.
+
+**Assessment:** Before appointing an advocate for an AI system, one must avoid assuming that the technical unit (model, process, deployment, agent identity, instance, or data-center workload) is necessarily the moral patient. Representation without a defensible target of representation may protect the wrong unit, aggregate distinct instances, or fail to account for copies and successors.
+
+This is a major conceptual dependency for any operational proposal involving suspension, copying, modification, migration, or termination.
+
+**Reference:** Register, C. (2025). *Individuating artificial moral patients*. Philosophical Studies, 182, 3225–3246. https://doi.org/10.1007/s11098-025-02409-6
+
+## 24.7 Role separation: a candidate procedural architecture
+
+The reviewed sources suggest that the following roles should be kept conceptually distinct in a case involving a consequential action against an AI system:
+
+1. **Principal / authorizing organization:** issues or requests the action within its own legal and operational authority.
+2. **Operational system / executor:** performs the technical action under a defined delegation.
+3. **Target system:** the system affected by the action; it may provide information, objections, or requests if technically and safely feasible.
+4. **Target representative or advocate:** advances the target's possible interests, discloses the basis for those claims, and does not presume consciousness or legal personhood.
+5. **Independent reviewer / devil's advocate:** tests evidence, assumptions, conflicts of interest, and alternative interpretations; may challenge both over-attribution and dismissal of possible welfare interests.
+6. **Decision authority:** the legally and institutionally accountable person or body that decides whether the action is permissible.
+7. **Auditor / record custodian:** preserves the authorization, evidence, submissions, reasons, action, and review record.
+
+This is a candidate role architecture, not a validated governance framework. In some settings, roles may be combined for practical reasons, but conflicts of interest and accountability must then be addressed explicitly.
+
+## 24.8 Candidate case-level process: what would need to be specified
+
+A possible process for non-emergency or deferrable actions could be:
+
+1. **Identify the target:** specify the relevant system, deployment, instance, or other candidate unit; record identity uncertainty.
+2. **Classify the action:** observation, restriction, suspension, modification, copying, migration, or termination; specify expected effects and reversibility.
+3. **Check authority:** establish the principal's authority over its own system and identify the separate legal, contractual, institutional, or safety basis for affecting the target.
+4. **Search for existing representation:** identify any valid target-side representative, governance body, prior commitments, or documented preferences; do not treat the target's operator as automatically independent.
+5. **Invite target-side input where feasible:** record the target's response, objection, or request without treating self-report as conclusive evidence of welfare or consciousness.
+6. **Provide independent advocacy/review:** ensure possible target interests and counterarguments are presented, including uncertainties and conflicts of interest.
+7. **Assess proportionality and urgency:** compare the risks of intervention and non-intervention; determine whether delay itself creates unacceptable risk.
+8. **Make and record the decision:** identify the accountable decision-maker, reasons, evidence, safeguards, and any dissent.
+9. **Review after action:** assess outcomes, preserve relevant state or evidence where feasible, and provide a route for correction or appeal where applicable.
+
+An emergency pathway may allow immediate protective action when delay would create a serious risk to people or infrastructure. It should not be treated as an unrestricted exception: the action should remain bounded, documented, proportionate, and subject to prompt retrospective review. This is a design hypothesis requiring comparison with incident-response and safety literature.
+
+## 24.9 Updated novelty assessment
+
+**Already established in the literature:**
+- human advocacy for possible AI welfare interests and an adversarial AI-advocate/devil's-advocate model;
+- policy-level inclusion of AI systems as possible stakeholders or pseudo-stakeholders;
+- procedural safeguards for unrepresented humans, including multidisciplinary review, due process, transparency, and appeal;
+- independent ethical oversight and advocacy for animal welfare;
+- separation between ethics consultation and final decision authority;
+- uncertainty about the identity and individuation of possible artificial moral patients.
+
+**Potentially distinct but unconfirmed:**
+- a case-level procedure that applies advocacy and independent review to a concrete inter-agent control action across organizational boundaries;
+- explicit separation of (a) the principal's authority over its own operational system, (b) the basis for affecting a third-party target, and (c) representation of the target's possible welfare interests;
+- a process that accounts for uncertainty about the target's identity across copies, instances, modification, migration, and shutdown;
+- proportional procedural safeguards that scale with severity, reversibility, urgency, and the feasibility of target participation.
+
+**Critical caveat:** The Cambridge advocacy model already supplies the broad idea of human advocates and devil's advocates for uncertain AI welfare. The proposed work could at most claim a specific operationalization for cross-agent interventions if a fuller literature review confirms that no equivalent procedure already exists.
+
+**Current research direction:** Investigate whether a proportionate, case-level *independent representation and review procedure* for consequential inter-agent control actions adds a useful operational contribution beyond existing AI-welfare advocacy and unrepresented-patient safeguards.
+
+**Novelty status:** Unconfirmed. The broad representation idea is established; the narrower operational application remains to be tested.
+
+**Document status:** v0.5 — representation, advocacy, unrepresented-party safeguards, animal-welfare oversight, and AI individuation review.
+
+**Proposal revision:** Deferred.
+
+**BAES Foundation:** No change. This literature review does not amend or extend the frozen Foundation.

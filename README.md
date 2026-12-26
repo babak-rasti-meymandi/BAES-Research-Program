@@ -33,6 +33,7 @@ Research status must also be explicit: proposed, planned, active, completed, def
 - [Source and Evidence Register](00-Methods/Source-and-Evidence-Register.md)
 - [Research Tracks](01-Research-Tracks/README.md)
 - [Project Registry](02-Project-Registry/README.md)
+- [R-004 — Human Competence and Effective Authority](02-Project-Registry/004-human-competence-and-effective-authority/README.md) — proposed preliminary research; not yet approved or active.
 - [External Engagement and Academic Collaboration](03-External-Engagement/Academic-Collaboration/BAES-Research-Overview.md)
 
 ## Related repositories
